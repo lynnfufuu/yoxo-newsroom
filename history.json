@@ -1,15 +1,4 @@
 [
-  "https://news.google.com/rss/articles/CBMidkFVX3lxTE0xZFljM0Z0QWZtT0N0TG5JcWRMUzVlVi10alpkM3NyNnN2Ykc4VU8za2tPQkhHTGlvRS1hLU9yYjQ0WEstZ0ZpenJ6a1NEcTJ5NDVWamJQbTAzZHk5cjJkSEQzTmZZWFdBaUM2MDVhbVYyOEFxUWc?oc=5",
-  "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQ3gtaWd0b0kybkpwLV93WURzOFppeXNHZDJjeWZCdGlFMDJhSVdWS0JMQUUtWHhYNlFKS1lLeWFNUHdUSmNYc3Rmd1FjbGpYVFJkSzU2UjZPREJyZ1hsdDBqM3k4NjlKamVSelA2eENFY3FsNjFaQUxtTVlLUElmRjNCdGlMdFhK?oc=5",
-  "https://www.dailymail.com/news/article-16328851/Girl-dead-London-man-arrested-murder-Stansted-airport.html?ns_mchannel=rss&amp;ns_campaign=1490&amp;ito=1490",
-  "https://www.videogameschronicle.com/news/fanatical-is-celebrating-black-friday-with-20-flash-deals-for-one-day-only-offering-up-to-96-off/",
-  "https://collider.com/hundreds-of-beavers-northwoods-christmas-re-release-december-2026/",
-  "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTFAxbzRVNDlSNFJkZnBHV19uT0hwVjZmUGtQNVVuUTR5SDNnYUtjXzRpeG1fQTg1UkZmcXFNc1BVUTRRZXFPeXFqVlRSMFRnRnZaQzEzQkdhWnNhYTFST09xOHByV3JpV2dJVzFHdURsNGtNNGRoSlpKeDBPSXZma25ZYmtJWEpJc1BHM0ZiQQ?oc=5",
-  "WatcherGuru/16383",
-  "disclosetv/22250",
-  "remarks/6572",
-  "https://www.eurogamer.net/runescape-developer-jagex-confirms-data-breach-urges-players-to-change-their-passwords-asap",
-  "https://www.eurogamer.net/call-of-duty-movie-captain-price-peter-berg",
   "https://www.gematsu.com/2026/11/ratatan-sales-top-200000",
   "https://www.polygon.com/marvel-eternals-kit-harrington-black-knight-blade-mcu/",
   "remarks/6570",
@@ -498,5 +487,16 @@
   "https://decrypt.co/384222/openai-countersuit-apple-trade-secret-theft-claims",
   "https://www.eurogamer.net/assassins-creed-black-flag-resynced-treasure-hunt-500000",
   "https://screenrant.com/blade-runner-2049-best-quote-sci-fi-history/",
-  "disclosetv/22249"
+  "disclosetv/22249",
+  "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5fV1FuMEdIUTJ5aTl0QmkzZnZTdVRuMF9KazBhdF9BM2tsQjNYSmt3WEtqdHFXVVpHVTc1X2xBX2xlYUxaZ1RZVFEta3ZHMmd4WFdLYjVISVNDd3c?oc=5",
+  "https://news.google.com/rss/articles/CBMiowFBVV95cUxNN3ZlSWFnbU5FQWoxMXNDWjVUanI1Sk53S1hOekd1aEYxVEppM0tiV2ZDdTFIVFRZRVVOalowdXctRTBFclhiOXFFdmU3NkpQUk9MYm1fLUNsYTU0dnZrT3JSNTA2X2xETTF4UzZ3VTc2UzA2aHI5M1ZKOXM1MjhFTlpqYkt1cnE3SG1YRHNsbDJVNXNQUWRiUkY3QnJvMG1tb1FV0gGoAUFVX3lxTFBsbzhXMG4yV1h2ME9JczR4aGxEb09fWnFJRTZNRmVkMmRhMmJkbko0SlM1Z09sTGp2RDlobUQyNWp1Y2tUS0dqdVVjckxZc1Vsci04aWszbExGeS1TUXprMTdsdk9YRVlKRXEwcDdlQzVwUi1mN2p1VnV3TDl5MVlXQklaaGFSVGk5aG9hTGY4bV9pZlp6WEhkclh3WmNtZGc5YTR6dUVLbw?oc=5",
+  "WatcherGuru/16394",
+  "https://theintercept.com/2026/11/30/iran-strait-hormuz-maritime-chokepoint/",
+  "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbm9zRGUwV2o2WW5sNXRMRkFZOXlBWVRFallzZ3VaVGNfd09NTHpUb3lxWFNMNnZYeHFmbFdJcVlkdFROWUxDZHpPbl9iZklUbV9DNnhwc0t0bnVaSlFnNmV6d3RXbjVzUkIzYjF0Q0w1Z3RYRkFfdTlLazNISGpWLTRzaVN4eFZiTjJ5VFB0dUpKVkM5WWl6YkFBOWw?oc=5",
+  "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMDdNbU5TQTQ5MEViR0g3VUlyMkV1RWM4em80WE5UVDlQNjdSalVoaVdxcWhsbWh4T250d01nMHpWeDFsZHhmVzZScnpxMEc5X1hvX2hsNzJIXzJwOHk4a01nMnhlb0dvN09mQ1pSRzNoWGUwYjBRM3lwTkFZUkFrbTNXNUh3M1p1dHlMSUFCX1JhaEJrRVNsSW1LNDhieGprblFNRTBQTQ?oc=5",
+  "https://variety.com/2026/film/global/sica-abidjan-2026-five-takeaways-african-film-tv-1236960795/",
+  "WatcherGuru/16404",
+  "https://www.gematsu.com/2026/11/jurassic-world-evolution-3-dlc-sanctuary-expansion-announced",
+  "https://screenrant.com/avengers-doomsday-loses-imax-theaters-korea/",
+  "https://kotaku.com/cyberpunk-shopkeeping-sim-probably-stolen-is-a-surprise-steam-hit-thats-as-good-as-everyone-says-2001000023"
 ]
