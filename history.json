@@ -1,15 +1,4 @@
 [
-  "https://decrypt.co/384414/morning-minute-amazon-and-google-release-open-sourced-frontier-ai-on-the-same-day",
-  "https://news.google.com/rss/articles/CBMiigFBVV95cUxNbWhtNmlBTDVfNW1hdlptY0NkdDZ3a2p5LWF0OHRsdHRLS3VPcmxDcGhqZWFuM3EzNmNRaFpHUi01NkttM0pnb1BZV200dEtiTXRVbFhic212UzdxTWFUWHJjZE42Sjhja0U1VG1wU0x4UlVSMUI0VmpIVjN5aEUySnJ4YUUxQThNU3c?oc=5",
-  "https://www.gematsu.com/2026/12/smilegate-to-publish-absurd-ventures-untitled-aaa-open-world-satirical-action-adventure-game",
-  "https://screenrant.com/animated-movie-sequels-much-darker-than-originals-ranked/",
-  "https://kotaku.com/how-to-see-gta-6s-hottest-sex-scenes-2001002237",
-  "https://kotaku.com/i-didnt-know-how-much-i-wanted-to-play-another-animal-well-until-i-tried-this-adorable-puzzle-adventure-2001002186",
-  "https://www.animenewsnetwork.com/news/2026-12-02/lufia-i-and-ii-the-sinistrals-saga-rpg-collection-launches-on-april-22/.244386",
-  "https://news.google.com/rss/articles/CBMilwFBVV95cUxOLXlXQ1dWUUt6NnpfY1lYQU4tZnJoRUxfU1cyWkprMTdfN1hiZjNlbzZubGJGMW1NR0hrYXlHcGVhSnJudGJHdkpkRXJWWERYWUlrSnhUWWlxNFFnWW96MVo4RkhHVGU5UllXRFN0X0w1enZmZFpQSkRNdVB2eEViajI0Mkp5am1ocU9uMzRsYXJxcXRzdjR3?oc=5",
-  "https://www.bbc.co.uk/news/articles/ck7v2mqd93mgo?at_medium=RSS&amp;at_campaign=rss",
-  "https://theintercept.com/2026/12/02/us-ecuador-military-operations-air-base/",
-  "https://variety.com/2026/music/news/suno-ai-music-christmas-holiday-remixes-1236963073/",
   "https://www.coindesk.com/markets/2026/12/02/trump-linked-usd1-s-administrator-moves-usd28-million-out-of-binance-hacker-s-wallet",
   "https://www.ign.com/articles/four-worlds-one-canvas-petit-planet-cartoon-saloon-story-of-seasons-and-terraria-paint-their-ideal-worlds",
   "https://www.eurogamer.net/grand-theft-auto-6-traffic-blocked-npc-driver-reaction",
@@ -498,5 +487,16 @@
   "https://www.bbc.co.uk/news/articles/ck9q8y9zgqe5o?at_medium=RSS&amp;at_campaign=rss",
   "insiderpaper/46316",
   "insiderpaper/46317",
-  "insiderpaper/46318"
+  "insiderpaper/46318",
+  "https://www.bbc.co.uk/news/articles/c63egdj4p3wqo?at_medium=RSS&amp;at_campaign=rss",
+  "https://www.aljazeera.com/video/newsfeed/2026/12/3/iran-says-us-naval-blockade-is-worse-than-military-conflict?traffic_source=rss",
+  "https://www.dailymail.com/news/article-16338503/Pictured-Fugitive-killer-stabbed-father-two-death-Knightsbridge-Mail-fought-unmasked.html?ns_mchannel=rss&amp;ns_campaign=1490&amp;ito=1490",
+  "cointelegraph/73695",
+  "https://www.videogameschronicle.com/guide/gta-6-watch-it-mission-walkthrough/",
+  "https://www.videogameschronicle.com/news/the-next-batch-of-xbox-game-pass-titles-include-a-number-of-paid-dlc-expansions-for-bethesda-games/",
+  "https://www.polygon.com/powerwash-simulator-2-cozy-games-no-farming-combat/",
+  "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9QZ3Zobm90bERnTFFEYkRKdzBIMlNISklacFRhNVluVWhGVlVFZlNEZV9ZbUdvRUlyWTlubnJTQjhndXVmZkpSWXMxeE1KcnV4Umlsd3BmRlBveHEtQlFN?oc=5",
+  "https://news.google.com/rss/articles/CBMibkFVX3lxTFBMWmEtTlY5Q1NmQlNhaFJUQlpvVDJ0VEhFRDdSNVdidnlVZkdZYTlYNW0tNmlPUW54cFp6c212dVVfRnJCSUF5aWlfQU5sMVNiRzhUd1JlZG5IUmtSX1FuR3JWZGFvbjlVNjNESVF3?oc=5",
+  "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVDNBcXVJN2VKOU1OV0FoeFJlQTgtNE9tX2hxNjhpZnJHX0lUektRcVhQaEpWYVRQcl9EbTRFTGpranpaczZCN2JTWmt4Q3NMMVhFaXJ6bFJreElaVzNMbUpYN193UW9xM2I4QnI5eTZPcjBtNmc3cjlMWVJKQnU1RTJGcWg5c0FQZnJzWmJKRVE5ZWM?oc=5",
+  "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZC1iaEM0VVczbk1XdmlCQS1kck5uTno4aG9OSURZNW56SzI2a1h3clVQRTRRdlZaVF9RcDljNzdCTERuNXZ0NlFzUVo4dFdZUWROSURudVJQNTUyX0tMNWpheS12TGZUZlJUUjFwbHFNZjRxVWNTY1BnUzR3dzFndzBhaDlHLXhwMHV6VFlPWVIyV3lYVEcxNkVqRTVEVVBibGl2OVVvZmd5LWY3MGZ5d0ZwQUQwYzhNWWk4alYxdXEzeUM5SE1oLQ?oc=5"
 ]
