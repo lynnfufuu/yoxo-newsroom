@@ -1,14 +1,4 @@
 [
-  "https://news.google.com/rss/articles/CBMinwFBVV95cUxPU2RfajVMdjhncXdTY3ZQMTlmekJKV01lVXVDUzB2UUV1MUpMOTBQT3pWRUx3eEZLV1FXYXU4ODhraVFlVXA3NkttaDRlY081YWk4eUZQdFhBa1NyalJYeE9nWGNVa2pVTFBCcW9DVFdrUmQxaHRldnpfeUdPdXkxX0MycDlOaHY0dEZxWnhIRW0xR29md2duc3hGM3RPU1XSAZ8BQVVfeXFMTWZFbmNRTU5mbjltMHhNYlkyLWc5dlo0VURuMVlqcjR0a1pZa0VaSkV4YXhpNFBGeVBvZjE2dUFqSTUzOEh2UWdHWkFlLUdiWWRKTlBQTzhYaW85Q3FKZXhmbkgtR3BPUWtDTmxYbXhXR295RU5aNlN2VUU2NGp2NnpxSG5qQWp1Y2p5SzN5OGFPUTlzVlA3WTQ2RXpMRnhJ?oc=5",
-  "https://www.aljazeera.com/video/newsfeed/2026/12/5/iran-cant-hit-us-soil-but-it-can-bomb-us-bases-araghchi-at-doha-forum?traffic_source=rss",
-  "https://www.aljazeera.com/sports/2026/12/5/chelsea-beat-liverpool-3-0-as-caicedo-shines-but-barcola-sent-off-for-reds?traffic_source=rss",
-  "https://www.aljazeera.com/news/2026/12/5/uk-spy-chief-urges-leaders-to-act-now-to-contain-risks-posed-by-ai?traffic_source=rss",
-  "https://news.google.com/rss/articles/CBMifEFVX3lxTE5VUnVpbmhmWFMxM1JmTXVBbjBhLTN5eXpsbFE3US1xVG5SYUZQRVU2T04yaDI1QXZ4VXctNU9RMmtMSUJuVkhZa2JmMXVBWWtpcUc4cWxDaWE3c19xZW0zTmYwZHJ2aGdJOE00WXUtRGpMRWFraWk2S1hmQnU?oc=5",
-  "CoingraphNews/23774",
-  "https://news.google.com/rss/articles/CBMia0FVX3lxTFBRVzZMVW5yNmFfa0dtbTExVmVyZU5fQlN1NFVJdjRTZG1OUjFMLVJRRFpzRTR3WmhFM3RGeHR4TW5fLU5qc2V6R1JyazBtUVBiU1BJTmR6aEZpbmZ5QVR3akU2TjY0dzcxbnlV?oc=5",
-  "https://www.videogameschronicle.com/news/amazon-primes-six-free-games-for-december-include-warhammer-40000-space-marine/",
-  "https://screenrant.com/mckenna-grace-hunger-games-sunrise-on-the-reaping-box-office-week-3-domestic-chart-result/",
-  "https://screenrant.com/henry-cavill-voltron-movie-mpa-rating-franchise-history/",
   "https://screenrant.com/barbie-2-margot-robbie-development-status-update-wb-merger-dana-goldberg/",
   "WatcherGuru/16587",
   "https://discussingfilm.net/2026/11/24/hexed-review-walt-disney-animation/",
@@ -498,5 +488,15 @@
   "https://www.polygon.com/fortnite-infinite-season-1-battle-pass-skins-list-outfits/",
   "https://www.polygon.com/fortnite-infinite-season-1-map-weapons-loot-pool-poi/",
   "https://www.animenewsnetwork.com/news/2026-12-05/cherry-magic-manga-creator-yu-toyota-to-launch-new-series/.244417",
-  "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbEdWZDZKM0tPRUhDZGNGT2EyQVMtLXlQVGdVRVlkU1RkRS1Eal9jcWgxckpBN1hVQkllREJBWnpVSWVUZE1NNXdiQjBXZDVEMHRqNFNHMHhjR1V2RWVOcXAwNHMySy0tSl9NZHdHMUYzbFJnUjRaWTlOSmtTXzFRdnBCUV9SbXhJY1JQS29YSDlhVXkxMHFwSTU2SzVqZTFqQWJ2TTVB0gGrAUFVX3lxTFByU1BEeGFsX1RIVkVyNDFPcVRCeGpUSjZRZmJ4UVhWSUdHbUJEbEVCOXdvRXI3NDhRSW9QWTBfRzktbi1XVHo5MzNnNkxWSGNmS28xNXladXpsYjZicklicVdleHZteWVYSFRyUVNsNFFLNlpENEdPR1RqUzQ0TUJhbUtMZWp2NUdWSHg0U0RGcGdUQU5GbENiYkxSUFN3T1A0ci1zOG41RldqUQ?oc=5"
+  "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbEdWZDZKM0tPRUhDZGNGT2EyQVMtLXlQVGdVRVlkU1RkRS1Eal9jcWgxckpBN1hVQkllREJBWnpVSWVUZE1NNXdiQjBXZDVEMHRqNFNHMHhjR1V2RWVOcXAwNHMySy0tSl9NZHdHMUYzbFJnUjRaWTlOSmtTXzFRdnBCUV9SbXhJY1JQS29YSDlhVXkxMHFwSTU2SzVqZTFqQWJ2TTVB0gGrAUFVX3lxTFByU1BEeGFsX1RIVkVyNDFPcVRCeGpUSjZRZmJ4UVhWSUdHbUJEbEVCOXdvRXI3NDhRSW9QWTBfRzktbi1XVHo5MzNnNkxWSGNmS28xNXladXpsYjZicklicVdleHZteWVYSFRyUVNsNFFLNlpENEdPR1RqUzQ0TUJhbUtMZWp2NUdWSHg0U0RGcGdUQU5GbENiYkxSUFN3T1A0ci1zOG41RldqUQ?oc=5",
+  "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMzR2Q09Qdmk4RFhDdjlaZGsxTlR3U0p5YU5za2cwa2JZQWczN0VZbUFpNUNTSTI3QjhPa1YtekgwX3hzeFpnQTlaWDNBUlRCLXlPX2xKSllmT2hfQlpPZDZtT09rdFdPSWVSMENFVDN3VHFGMUdkZ2VONGpEQ1ZIYWM2dXI0ckxuX1ljVUJaS1ZXZnJzcllFUQ?oc=5",
+  "https://news.google.com/rss/articles/CBMimgFBVV95cUxOODBqZlE4X3NiczBtTGx0TzctUDZaekZsY3JOVHh3VG0wNGltNFhWMkhxSFlNeXNidkxpaV9RNmtkaFZXZGVZdjAwdGdXQ3lSblY1TEFPUGh5am9MVjh2UjMycUJtU3F1dTE5SXlvRjlxM0hsUTZ6LXh0NS10alVlc1lkd2xBNmdEdWYwalJGblY0eGlQaUpUWWVR?oc=5",
+  "https://discussingfilm.net/2026/11/17/sunrise-on-the-reaping-review/",
+  "https://variety.com/2026/music/news/katseye-accepts-variety-hitmakers-group-of-the-year-1236966003/",
+  "https://variety.com/2026/music/news/cardi-b-confirms-third-album-tour-no-plans-to-act-hitmakers-1236966782/",
+  "https://www.aljazeera.com/news/2026/12/6/fears-of-another-rebel-takeover-in-drc-grow-as-fighting-nears-uvira?traffic_source=rss",
+  "https://www.dailymail.com/news/article-16347853/Bullseye-Killer-four-murders-vicious-rape-NOT-commit.html?ns_mchannel=rss&amp;ns_campaign=1490&amp;ito=1490",
+  "CoingraphNews/23764",
+  "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbGFOMDF1Qk53YzBhNXZpY09aZmNPRDA0eExUU2V6aEw3RTA1cHRyR2lZSjhkaURxaW1reUtPaVNHbTNvY0Q0cTdqYWVocmNhTWVjY2tFNGVHRG56NGxDUldvelRpenFCcUpHODBScXRBeVRkMXVEc3h2NWJWcVh4R2tjTDVqc2dRUEQwU1JUdVFWU2FHcUpvM1VLZklfWl96b1ZPek9Vem8xQzEz?oc=5",
+  "https://kotaku.com/world-of-warcraft-forever-is-teasing-a-brand-new-pirate-themed-raid-2001004259"
 ]
