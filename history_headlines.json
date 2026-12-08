@@ -1,13 +1,5 @@
 [
   {
-    "text": "UNPATCHED APACHE EXPLOIT ALERT",
-    "time": 1796639608328
-  },
-  {
-    "text": "EBAY PULLS $100M VAULT",
-    "time": 1796639631158
-  },
-  {
     "text": "ARKANSAS TORNADO EMERGENCY",
     "time": 1796640367091
   },
@@ -1198,5 +1190,13 @@
   {
     "text": "PATRICK STEWART WRAPS AVENGERS",
     "time": 1796749691533
+  },
+  {
+    "text": "HOLIDAY COSTS SET TO SURGE",
+    "time": 1796750437536
+  },
+  {
+    "text": "CAIRN ARRIVES SPRING 2027",
+    "time": 1796750551019
   }
 ]
