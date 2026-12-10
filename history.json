@@ -1,15 +1,4 @@
 [
-  "https://www.dailymail.com/news/royals/article-16356793/While-Prince-Harry-dredges-Dianas-death-Meghan-uses-childrens-voices-popularity-boost-Magic-FM-Subscribe-DailyMail-inside-story-RICHARD-EDEN-RICHARD-KAY-CHARLOTTE-GRIFFITHS.html?ns_mchannel=rss&amp;ns_campaign=1490&amp;ito=1490",
-  "https://www.dailymail.com/news/royals/article-16357109/The-Princess-Wales-hugs-children-charity-event.html?ns_mchannel=rss&amp;ns_campaign=1490&amp;ito=1490",
-  "https://www.dailymail.com/tvshowbiz/article-16356651/Cole-Palmers-devout-Christian-girlfriend-wipes-trace-Instagram-police-kicked-15-000-night-Mayfair-hotel-5am-partying-12-women.html?ns_mchannel=rss&amp;ns_campaign=1490&amp;ito=1490",
-  "https://www.dailymail.com/health/article-16356735/Contraceptive-used-millions-UK-women-carry-brain-tumour-warning-heres-safest-type-take.html?ns_mchannel=rss&amp;ns_campaign=1490&amp;ito=1490",
-  "WatcherGuru/16667",
-  "cointelegraph/73829",
-  "cointelegraph/73831",
-  "https://www.videogameschronicle.com/guide/gta-6-catch-me-if-you-can-trophy-achievement-guide/",
-  "https://www.gamespot.com/articles/a-longtime-mass-effect-fan-is-now-writing-amazons-tv-adaptation/",
-  "https://www.gematsu.com/2026/12/co-op-fishing-nightmare-chums-announced-for-pc",
-  "https://www.polygon.com/chums-day-of-the-devs-reveal/",
   "https://www.polygon.com/day-of-the-devs-hoot-reveal-monument-valley-developer/",
   "https://www.polygon.com/ps-plus-game-catalog-december-2026-update/",
   "insiderpaper/46450",
@@ -498,5 +487,16 @@
   "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNLThrQklNOUdYdHZsY0h1UTViWE01MVIzQTNaeFhQb3FxaHhuaHRFWU1MSDNCSTFkR3QzaXJDZnRsMVVuRHVJSjVyM0xUaFA4S3lycmg2RUhydmJFemZVRUoxOHZ3Wm1sZjJIM2JsTFJLa1pjLWdOWUNQNmpSRndrcm9lS3Y0Qzl0UEtVMUxWc3JEM05tYXExTVBUZ3djUmwzdExKS3Y5bVpJMEkycV9HVENoY29yell1bXpzakdIclR0ejJrb21fSHcyblZEUGk1anFTZkpPQ1JLNC1uY1VacWZKRFpTeUVuWjZlWnVoY01xUDFRMm9vaXdiX3g4N0ZsUUtBanI4elp1b1U?oc=5",
   "https://news.google.com/rss/articles/CBMifkFVX3lxTE9OQ2dpMkg4c0pvUjFvR0lsMFdINzNEdnVyVEZUWWhqNE5Qbm43SHNITHVQWHVQUmZzUk1XTnVfcWU5YlFZUDdiZUE4MnZKdzFvVDg5VHlzbjQyeUtkMFVLUEw3bV8zZ1NBMkY4Y0FsWHN4dHphM3hXeVhWR0RCdw?oc=5",
   "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVzU3bGRFRC1GVUhYV0p2dE1XM2ljczJ0eGt5eFhfYnRkb1Exc2hIVm5jMDJPR1R4Y01kMVNHWHJWNF9fS1VwVllHREUtdU9oTklKMHMzREVfRjd4UW9PUk5QM1J5aG9iN3VOa3pZZExIZkxJM0NPWURwbTdXdTRodkhnZzQ2bnJnLW14azdtX0Z3dC1lUVZuOFJDdjlubDVvMFRkRU1TeHRwZzlvOEcxejRn?oc=5",
-  "https://www.bbc.co.uk/news/articles/cv36g2y2pl0po?at_medium=RSS&amp;at_campaign=rss"
+  "https://www.bbc.co.uk/news/articles/cv36g2y2pl0po?at_medium=RSS&amp;at_campaign=rss",
+  "disclosetv/22374",
+  "insiderpaper/46464",
+  "https://variety.com/2026/film/news/makkal-kaavalan-star-india-censor-board-restoring-ambedkar-name-1236971080/",
+  "https://www.aljazeera.com/news/2026/12/10/storms-claim-more-victims-as-they-batter-gazas-displaced-population?traffic_source=rss",
+  "https://www.rollingstone.com/music/music-news/phoebe-bridgers-punch-brothers-kill-me-live-kimmel-1235673326/",
+  "https://decrypt.co/384889/google-13-quantum-computers-crack-bitcoin-21-seconds",
+  "https://decrypt.co/384887/french-lawmakers-propose-five-year-jail-terms-for-using-privacy-coins-and-crypto-mixers",
+  "https://www.gamespot.com/articles/gta-6s-stephen-root-reflects-on-being-in-the-biggest-game-ever-and-working-on-it-for-three-years/",
+  "https://screenrant.com/slayground-a24-movie-first-reactions/",
+  "https://news.google.com/rss/articles/CBMirwFBVV95cUxQeWVFTnEtd3duMUxnS3VyOS1HZXo3bE1helVQNFFtbEFBRXNEazJ0Zmh6ZmtNLS13M081Y0t6V3pXcE1ncVp4NHEwdkRDeFMwQ2tCYk5JZTlodFFydlZzV3ZLMzBGRmoyWUVOdEh5WVpxVHptQ3ViWkxlcmdjbDEzbl9Ucy1zREEzem5MdjYxR2ZrYTF0cWFCd3hsZzRxTkszcXJKQkdFVHB6bC00UG4w?oc=5",
+  "disclosetv/22373"
 ]
