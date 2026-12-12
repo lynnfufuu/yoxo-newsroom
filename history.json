@@ -1,14 +1,4 @@
 [
-  "https://news.google.com/rss/articles/CBMipAFBVV95cUxPaVlZOWxCV1Zna2ZWaThJd1ZUc29oNFdKVUp2VHYzUmpMVXVwbDltSmQzbEo1bE8xN3ZLRnVvZzNoTzNSdjZ4TlhXV2NNRV9IMWtkTExxczQ0TjMzU1U1OU9vREwybDQtcGVoak5wck1KclBwNDd3bWZVY3BJY2E0ZWhrbEtnLUhXNXkwMzBhU1NDOVhZRVZ0Tkt5ZUQ0Zy16RTJ0MA?oc=5",
-  "https://kotaku.com/final-fantasy-7-revelation-will-demand-250-gb-or-more-of-your-ssd-2001007916",
-  "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeXN5N1RhWjkzSzRhV2trcE5aNENWMkZaVThpSFdZdmhYNVdiTHZSU0JkYWRSZVZEaDlRVXBZS1BQZFg0YVctRU1HaW5ITWlLaFFRV1R3SVR3Z1pNb1U5bVlCTzlJOGxBZnM5Z1RFRWJsNVRZQS0xcG93MEZfZDJ1X0trMm56Wml6?oc=5",
-  "https://www.aljazeera.com/video/newsfeed/2026/12/11/firefighters-battle-truck-blaze-amid-high-winds-in-arkansas?traffic_source=rss",
-  "https://www.aljazeera.com/sports/2026/12/11/qatar-coach-lopetegui-falls-ahead-of-asian-cup-with-martinez-lined-up?traffic_source=rss",
-  "https://news.google.com/rss/articles/CBMidEFVX3lxTFBqM3NwaGNXZkhvZ2xFMThYaEJyc2lab18ycXJ4cUdVcHdwMXNxZnBXQUNHVG5ORnVJTWxxNjR3UnJMSEZ4bmI3UU53V1BaZWlNaTRZZVByajhUaVRDTUJzelRqdGxTdS13WGh6TmpiWnd5cVpZ?oc=5",
-  "https://www.rollingstone.com/product-recommendations/gift-guide/best-christmas-gifts-for-siblings-brothers-sisters-2026-1235674464/",
-  "https://www.rollingstone.com/product-recommendations/tech/best-desktop-computer-speakers-1235627254/",
-  "https://www.rollingstone.com/music/music-news/cher-drops-conservatorship-bid-for-elijah-blue-allman-1235674495/",
-  "https://decrypt.co/384973/anthropic-ai-models-learn-bad-behavior-before-safety-training",
   "https://www.ign.com/articles/injustice-3-trailer-every-hero-and-villain-in-the-dc-game",
   "https://www.eurogamer.net/big-walk-xbox-boycott-free-palestine",
   "https://www.eurogamer.net/duskbloods-limited-edition-switch-2",
@@ -498,5 +488,15 @@
   "https://www.polygon.com/santa-clarita-diet-netflix-zombie-comedy/",
   "https://www.polygon.com/miracle-mile-free-tubi/",
   "https://news.google.com/rss/articles/CBMijwFBVV95cUxQVnVxMVZzS1pvR2RCNGZ0WnJDUnllODg5V0NTdUhZTUhIcUd6ZkFqYVVrT0NKTXg1bEZESlJIT2R5dXY3cUhSRnZ1RkxmWW5EVzc0R2ZfSGh0YlU0SXU0enZvTmZqV0t5ZV9TbjNRTUlYMXMyY3Fwb3VIMF83bUF2RFJKa1RxZjRFSkgwWkZlOA?oc=5",
-  "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOXzZkYldfNnVwSnR1VHZuMURCeDRqNW5tOWNmVkFBXzU2NE9fLXMxUU9CVlh2SFRuTHR5RnNyMlZaMzMwVXRVLVJFazd0YXdnOEFOZ0l1ZksyaHpveVFueHJTSVNTd1E1eVVGLVlIYnlpaEc1VThaVDIySUllS29qT1p4RlIwSTBTcVUtNWdiSmpaYlVrNVJqRlVabjNaczAwRnpoaXRjekk4NjVBTHNUTGxVQ3VCbzk1UW8xejZuUF9ONjdZN2xfQUptbEwyV2ZyLWFheHBKUjFxd0tySEI0?oc=5"
+  "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOXzZkYldfNnVwSnR1VHZuMURCeDRqNW5tOWNmVkFBXzU2NE9fLXMxUU9CVlh2SFRuTHR5RnNyMlZaMzMwVXRVLVJFazd0YXdnOEFOZ0l1ZksyaHpveVFueHJTSVNTd1E1eVVGLVlIYnlpaEc1VThaVDIySUllS29qT1p4RlIwSTBTcVUtNWdiSmpaYlVrNVJqRlVabjNaczAwRnpoaXRjekk4NjVBTHNUTGxVQ3VCbzk1UW8xejZuUF9ONjdZN2xfQUptbEwyV2ZyLWFheHBKUjFxd0tySEI0?oc=5",
+  "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSnBiRWNMV2ZzcU1GZmJGeXBKZF8tVk5UMkpEQkpEOWVNQnVWc1dOcGtCWnNPZERpRF9LcjlnVExvQWc0YmhUZ211Vy1tWGEwOHV3bzYtMTM1UEU1Z2RnSnlnMDYyUTdlSl9nWHZ1cEIxS09nZXA3LTBMV2l4V1ZVYndpbVNBY0hKRmZBeG5xTkk3Y3ZDV3BOV1lMZU8?oc=5",
+  "https://www.politico.com/news/2026/12/10/gop-amnesty-immigration-fight-01198863",
+  "https://www.politico.com/news/2026/12/09/vance-gruters-rnc-chair-fight-01203573",
+  "https://theintercept.com/2026/12/10/gadi-eisenkot-israel-palestine-west-bank-gaza/",
+  "https://www.aljazeera.com/news/2026/12/12/theyre-not-fascists-some-welcome-afd-win-in-germany-amid-disdain?traffic_source=rss",
+  "https://www.aljazeera.com/news/2026/12/12/mourners-pay-tribute-to-punch-the-lonely-monkey-in-japan?traffic_source=rss",
+  "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSS1qRWtzcU5YdXNrRFN3MTRmV1hSNHRlV2psR0ZIbXRjb0twRzBwUzVRVDNKOE1JajRYLXR0N3pTS3pmdFBkLVVSNkMzZjVoc1hDTGQxTVFKTFp0Zl9yRlI0NUFoX2FuSGxuQmg5c2NzUmZaSHlUWlQyNVZZZjNnbWY0QTl5dHdEVlFJaEN2SXRKQjMzd09rZ0JULVRycWpvdmZ0aEdB?oc=5",
+  "cointelegraph/73878",
+  "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSXVKS2RQOG9FNVI2UGVJM1N2UTJWMkQyVV9CdlNtSF9xV0l3a2xzWlBpSS1MMUNGWHBHUVRtY0ZhT2ttZGx3ZHYwR01FZzY2YXBpelg5Tm5UMTVseGR2QXN6M215ZUlzVEFHV3RTQnlxdm45Ump4cWVCdU1Xa3p5bWdn?oc=5",
+  "https://collider.com/mr-malcolms-list-leaving-netflix-january-2027/"
 ]
