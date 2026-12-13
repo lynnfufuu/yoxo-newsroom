@@ -1,14 +1,4 @@
 [
-  "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUTFMejRmdVRXQ29CU1U4SHp4bk1ZUkN6SklPM1Yxako0Vl9PRS1CVGNkZ0NwNjVETFlCejBjRXRGVkZVYXQyMXBLcG1jTkJYQjZrYmpuTUtaUWZfU2VFTmN3NWRPaDFuZktpTVlsanJ4UFQ5TUE3V21wbVdQTWJ5RW1QdUo4VGN2UXc?oc=5",
-  "https://news.google.com/rss/articles/CBMiugFBVV95cUxOSjNQZ0hneS1DejRJMmFLdjlHb1M0ZWdlemZyaTlIdWFQTVY1TTRJc2E1NnJxa0Q3RGNpQmtuLVJuZ204am84SjNfeEU5SUZKSWtxRG9BVEJIeGVraUN6UGtWazlLU3VaRzktalM3TDdSQWNLQWpzV0N4U0JfQWNReTlLQ0htR0ZDMl82LU1FOGdaRmhGdVJMV0RYczdmRm9Sc3lBVXdfVFlCdzdQSFcwSzF2b0lvRVV1QXc?oc=5",
-  "https://theintercept.com/2026/12/10/cbp-surveillance-app-citizens/",
-  "https://variety.com/2026/film/features/john-leguizamo-jaafar-jackson-the-odyssey-michael-challenges-1236966241/",
-  "https://www.rollingstone.com/tv-movies/tv-movie-lists/best-music-documentaries-of-2026-1235670335/",
-  "https://www.ign.com/articles/until-dawn-2-ps5-where-to-buy",
-  "https://www.videogameschronicle.com/news/the-duskbloods-is-getting-a-limited-edition-nintendo-switch-2-console-collectors-edition-and-amiibo/",
-  "https://www.videogameschronicle.com/news/activision-confirms-the-simpsons-hit-run-remake-developer-and-shares-before-and-after-screenshots/",
-  "https://www.videogameschronicle.com/news/a-new-phoenix-wright-game-is-in-development-capcom-has-confirmed/",
-  "https://kotaku.com/grand-theft-auto-6-no-longer-has-a-99-on-metacritic-and-thats-fine-2001007945",
   "https://kotaku.com/clair-obscur-expedition-33-sequel-dlc-game-awards-concert-teaser-2001007939",
   "https://kotaku.com/how-to-get-started-in-silksongs-sea-of-sorrow-dlc-2001007912",
   "https://www.polygon.com/denshattack-sequel-talks-future-plans/",
@@ -498,5 +488,15 @@
   "https://www.videogameschronicle.com/news/clair-obscur-expedition-33-tour-finale-will-be-the-largest-ever-video-game-concert/",
   "https://www.videogameschronicle.com/news/the-game-awards-2026-complete-list-of-winners-as-gta-6-wins-game-of-the-year-and-7-more-awards/",
   "https://www.videogameschronicle.com/news/star-wars-knights-of-the-old-republic-remake-trailer-confirms-2027-release-xbox-game-pass-on-day-one/",
-  "https://collider.com/stuart-fails-to-save-the-universe-season-2-release-window-2027/"
+  "https://collider.com/stuart-fails-to-save-the-universe-season-2-release-window-2027/",
+  "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVUk5aDdfMkRhUGE5cHlHaHJDbjBoZ283MkhoSnA3SUpIY1dmRF9HcGo2R01vdDhKUWhSamxVNmFUOW81ZkVDU05FMkYxOF9OSWJaOE9WYjZHc2ZXbFZqcGhPUjdVSU5iVWg1cEhvT2tRY3ZGVWd2aWxFdUR0X0owTDJ4eFhLU29lOWdVLU9oT0RNdHV4Q3ZBM0FEQUVoT21OcDVZNktIRlY?oc=5",
+  "https://news.google.com/rss/articles/CBMingFBVV95cUxOWWZmNDhscVBXN3c5UlVlMF9HeXAyOERUY3lfTFdpdmgxLXAtVlgtemZjaVRRWGRxUE8xUzZZcUc3YTB4TjI4TjNneFZlaE5mcEtGTkk0LVNWUjdwSlN0V215VEtZWFBpc0lWM3MwakF6YVNocnFkdUlSOHo5djZ6V191MTZEWW5aLTJuOVE3SHpVUEViZFNiUzl0LUN5Zw?oc=5",
+  "insiderpaper/46507",
+  "https://www.aljazeera.com/video/newsfeed/2026/12/12/ben-gvir-sprayed-by-water-cannon-during-anti-eisenkot-protest?traffic_source=rss",
+  "https://news.google.com/rss/articles/CBMirwFBVV95cUxNYlIyVlN4d211NjQzT1Etc2FBSzRlUnYxRGUtekNsLU9pUlJ4ZWx4QjlvUlI5QlljbTh0d2JDdnZlNVFIdXpiWDRleVgzczZsRmpCZ2VCOVlGcXFuOHFLWU5QSnNTWGw1eUlsbzZNN2FtNnJBeHpLRzhxcDhSaHptNzBDd19SLTRQakg4NF9PVjFGVV95eUZFMFVWV21uYzM2NGFLcVZUWnFXLW9FMXZr?oc=5",
+  "CoingraphNews/23785",
+  "https://news.google.com/rss/articles/CBMijAFBVV95cUxNM3cySnlrR3o2N1lGS1RPc3BMYnVUTmtDQ0ZyT0tlLS05YzhkX2dka2ZRT3BDUksxTl9lczBfMXdzSE1tc2w0Sy1NREFzd1lCRU5vbUx5WVp5elhnNEQ5ajBiTFQ4cFhST2pxaFNoU1llRUV4RWw0SW5uUUk3T2ZwdC04N2haaDVzWlJpOA?oc=5",
+  "https://collider.com/best-fantasy-audiobooks-listen-now/",
+  "https://collider.com/titus-welliver-the-westies-season-2-renewed-bosch-replacement/",
+  "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQTZGbGNpMTZ5ckp2Nm4ycEhCWWxaZV80dlZvcGMtZkk1WDhjRnF1T0ZIbE9qOVBDLURxZ2RRSkV2eDg0aVByUHFKUjlQRFcxQTZNQ2RqT0JpVW84bklDWWdQdDZXaHlWYmpQMmpBQ1p2VGswaVlCUXpGYXIxblJIczJSV01zOGZZYUUxU3h1YmRUY0dCRHJjQU5vTlVIN0Z2dnd5azI5aw?oc=5"
 ]
