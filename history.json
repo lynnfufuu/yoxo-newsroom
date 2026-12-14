@@ -1,14 +1,4 @@
 [
-  "https://news.google.com/rss/articles/CBMihwFBVV95cUxPQ21DX21IcmxkQ2tURU54cnpISWtJSG9zRlpuLVlDa0lzSDRWaDJXMkwwZnNXVzdBeXRZUnRKRzVMLWNjVHI2c05GYWNhNGJFV0lKYXk4UDY2Skc3SldmNUg3dGRFRHA1T20td1pOVm95ZndNci1sX1RIcXNtRUdOUEwzREdFd2M?oc=5",
-  "https://www.dailymail.com/news/article-16366835/Russian-spies-staged-cyber-attack.html?ns_mchannel=rss&amp;ns_campaign=1490&amp;ito=1490",
-  "https://www.dailymail.com/news/article-16366595/victims-Southport-help-council-fund-LIZ-HULL.html?ns_mchannel=rss&amp;ns_campaign=1490&amp;ito=1490",
-  "https://decrypt.co/385038/vitalik-buterin-crypto-lets-you-choose-your-own-reversibility",
-  "https://news.google.com/rss/articles/CBMilwFBVV95cUxORFZOeGJGczhsaDBvVVo4WlBmeGFhaDBwR25aekZQQlNGSHI4V01yU08wWUF5RmJKblAyWWNzdV9EaGFPZ3dpektXVFVlQlhwS1RSTERWcFRGcTFzd09iby01UjBIQUhhV19RejVBcmlJZUdqR3BraW9mRnlyZnA1QlI1ZF9RZFdiMHM5VHpvSUJqZnFKT2E4?oc=5",
-  "https://www.ign.com/articles/best-deals-for-december-12-2026",
-  "https://www.eurogamer.net/witcher-4-1-million-wishlists-lady-gaga",
-  "https://kotaku.com/doomsday-cast-caps-off-kai-cenats-avengers-marathon-despite-the-streamer-dozing-off-halfway-through-2001008171",
-  "https://www.polygon.com/magic-arena-pro-tour-qualifiers-best-of-one-pay-to-win/",
-  "insiderpaper/46502",
   "insiderpaper/46510",
   "https://news.google.com/rss/articles/CBMizgFBVV95cUxPNWdBQjZRXzhvZW5hYjlzWHZ3NzZxd21nN0FZcFZ6VTI5RkliUFNSaWVHaFNxazNpTzY2ZmV6Y1h1M1poUE1UUG1JaWF2NHRZd1lZRVgwMklQNnc2TURKd0ctaHNJM1ZZWXRaT0lrUkRDV0Zja2FBS0ZQVEFnczlndkY1dlNKVVBYVm10YnBlVjZydy00RU1WNGRzYlFqZE5ReWF0TkF6MmktMkROVnlhSjk2SXFDdHFTYkVPRlA1OHZNWG8yQ25jRUlOREkzQQ?oc=5",
   "http://www.democracynow.org/2026/12/9/andreas_malm",
@@ -498,5 +488,15 @@
   "https://www.videogameschronicle.com/news/xbox-says-players-are-being-incorrectly-suspended-after-earning-gta-6-achievement-with-swearing-in-its-title/",
   "https://www.polygon.com/hollow-knight-silksong-seaswimmer-undersea-fast-travel-how-to-unlock/",
   "https://news.google.com/rss/articles/CBMizgFBVV95cUxOX2JlaVNlRTVZX1NoR0x0aGhNaFc1elhvYTg3c0o2TnhNRVJHSHVUNnNnRTNQLWdITmplOVBzQWhNMFJwOUN2T1VKMXJJdUIwUGZGT1ZoUW5hNDg5cm1veEgzeEQ2ZHFfU3FCLTlBaW5wSGdpU1BQU3dLZVMxWXZUalNGc2RqVmhFY0R2bXEzd29jTm9XNVBTdDF5X3FxUVgwaWNoei1nRTA1dDlJeWRXeV9WYWdmY1Nhc20zMWt1cHVMMzJFQ0pYSkhhRmJLUQ?oc=5",
-  "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWUs3N0RyQUlmQU5qdW8xN2YwSHNaNmhmSDBzMUZaMlV6YWF5SnpCX2Z3UHNtQjNzV0I5R210N1lKRVNpRFFCNVU5aWR4cmc2Mk5CU0JaUkN6eUZHQ1E5NzAzV0dHMDdJNEhFbGNvbHhZOUtpbXVSLVo2ZmdqR0otQzczSVBJcFM5LXpLNE9wTjNab2NnY08wX0hXZjJhRkZVZ0FNN2xB?oc=5"
+  "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWUs3N0RyQUlmQU5qdW8xN2YwSHNaNmhmSDBzMUZaMlV6YWF5SnpCX2Z3UHNtQjNzV0I5R210N1lKRVNpRFFCNVU5aWR4cmc2Mk5CU0JaUkN6eUZHQ1E5NzAzV0dHMDdJNEhFbGNvbHhZOUtpbXVSLVo2ZmdqR0otQzczSVBJcFM5LXpLNE9wTjNab2NnY08wX0hXZjJhRkZVZ0FNN2xB?oc=5",
+  "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdExwN211NTFQVW9BMllNbzFLTUIzb0Y5UEMxMUJ5TkItSjdua1ktMmpkbFlldW1Fc1BPT2dzbTcxSWNPRC1SSDlEaWo2TllBZmpXNGp3SlhqcC1RVTVwRUR1WkpCUHAwWlNqUTFmd0xtMzBpQkkwcVlkWUVJT21pbTlUbVlRc053dXdnWW9ad0RNTHdKN1d4YnlqWVZhOTlfaDBYTl9GM3RVai05cHl3SE1DQzFnMlBnRHc?oc=5",
+  "https://www.aljazeera.com/news/2026/12/14/eus-kallas-headed-to-israel-for-talks-with-new-govt-on-potential-reset?traffic_source=rss",
+  "https://variety.com/2026/film/box-office/how-to-train-your-dragon-2-new-release-date-emma-stone-the-catch-removed-1236974229/",
+  "CoingraphNews/23787",
+  "cointelegraph/73925",
+  "https://www.ign.com/articles/death-stranding-2-ps5-deal-december-2026",
+  "https://kotaku.com/nintendo-makes-a-big-move-in-its-ongoing-war-with-eshop-slop-2001008525",
+  "https://www.polygon.com/gta-6-poop-manure-heist-robbery-trick-method-where-to-find-tractor/",
+  "https://www.animenewsnetwork.com/news/2026-12-14/kono-manga-ga-sugoi-editors-unveil-full-list-of-top-2027-manga/.244728",
+  "disclosetv/22402"
 ]
