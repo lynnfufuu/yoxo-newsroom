@@ -1,14 +1,4 @@
 [
-  "https://news.google.com/rss/articles/CBMilwFBVV95cUxORFZOeGJGczhsaDBvVVo4WlBmeGFhaDBwR25aekZQQlNGSHI4V01yU08wWUF5RmJKblAyWWNzdV9EaGFPZ3dpektXVFVlQlhwS1RSTERWcFRGcTFzd09iby01UjBIQUhhV19RejVBcmlJZUdqR3BraW9mRnlyZnA1QlI1ZF9RZFdiMHM5VHpvSUJqZnFKT2E4?oc=5",
-  "https://news.google.com/rss/articles/CBMimwFBVV95cUxOc0JBX0ZnbGl4RmhyMkxlaVBaTUZFZVBUMGc0U3JKazE5MHkxM01sUm9QSWZaWE9vSjBXRHl2bFpBSndlVFNIY0J3SlBzQ2dIeThXUy1DQlU5N3ZUNnRtRGlVdGZxdzI0aTB6VHVqWmNiNUdpRm9WVmp3MWEydzhXMGVhcXFCc0lmZkFhdGMtQTlfQTZVZFZETVB3dw?oc=5",
-  "https://www.eurogamer.net/ali-a-fortnite-infinite-token-video-taken-down-epic",
-  "https://collider.com/hunger-games-sunrise-on-the-reaping-box-office-overtakes-harry-potter-chamber-of-secrets-box-office-500-million/",
-  "https://collider.com/sci-fi-tv-shows-pilot-episodes-perfect/",
-  "https://screenrant.com/the-hunt-for-gollum-lord-of-the-rings-movie-tradition/",
-  "disclosetv/22402",
-  "insiderpaper/46502",
-  "https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&amp;at_campaign=rss",
-  "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&amp;at_campaign=rss",
   "https://variety.com/2026/music/news/don-toliver-nitrous-billboard-tops-chart-1236973587/",
   "https://www.aljazeera.com/video/newsfeed/2026/12/13/milwaukee-mourns-david-alston-mosque-volunteer-killed-in-shooting?traffic_source=rss",
   "https://variety.com/2026/digital/news/book-of-mormon-crew-member-dies-1236973594/",
@@ -498,5 +488,15 @@
   "https://www.gematsu.com/2026/12/ace-attorney-next-chapter-announced-for-ps5-xbox-series-switch-2-and-pc",
   "https://kotaku.com/eve-online-suffers-major-data-breach-potentially-exposing-real-world-identities-of-players-2001008326",
   "https://news.google.com/rss/articles/CBMizgFBVV95cUxOX2JlaVNlRTVZX1NoR0x0aGhNaFc1elhvYTg3c0o2TnhNRVJHSHVUNnNnRTNQLWdITmplOVBzQWhNMFJwOUN2T1VKMXJJdUIwUGZGT1ZoUW5hNDg5cm1veEgzeEQ2ZHFfU3FCLTlBaW5wSGdpU1BQU3dLZVMxWXZUalNGc2RqVmhFY0R2bXEzd29jTm9XNVBTdDF5X3FxUVgwaWNoei1nRTA1dDlJeWRXeV9WYWdmY1Nhc20zMWt1cHVMMzJFQ0pYSkhhRmJLUQ?oc=5",
-  "https://news.google.com/rss/articles/CBMifEFVX3lxTE1GY3ZmZUJnS3ZKaDFpVGtscnB2N0h6alVwWEp0REV0LVhJZ2gwTlNjYTViVGpoTnQ3WjRwTllFT3g5dXNya0dyRC1HTjhnbXB5TTJLVkZjb3g5bGJsd1RLOFdWWFFSU2tzNHlMY1pVZ0RqUkxLRmxiV1E0ZzA?oc=5"
+  "https://news.google.com/rss/articles/CBMifEFVX3lxTE1GY3ZmZUJnS3ZKaDFpVGtscnB2N0h6alVwWEp0REV0LVhJZ2gwTlNjYTViVGpoTnQ3WjRwTllFT3g5dXNya0dyRC1HTjhnbXB5TTJLVkZjb3g5bGJsd1RLOFdWWFFSU2tzNHlMY1pVZ0RqUkxLRmxiV1E0ZzA?oc=5",
+  "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&amp;at_campaign=rss",
+  "http://www.democracynow.org/2026/12/9/jacky_liang",
+  "https://theintercept.com/2026/12/14/pentagon-oversight-trillion-budget/",
+  "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZzNhLWM3bjB1cEVMVXEyV19KcVdUOTJzVGROZ3k5U1pOUjZYZi12RlNNa0E3UnJScFNEdzhUcTNTLWEtdFl4SkpZNXRCNlpMUFc4ZkpyR3R1a25mUUZIeWx5MURBdjBMWHJDcnpudUlsTzhQRGtURVRCOXpJU3YzRkNTZDdCSUVQUVVlb1ROTmx6UTA5c3VwMDFjRS01TWJvRGljbVpHcm9ONzN3RlFfbjRn?oc=5",
+  "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSmZsNEdFZVBacDNLZm1fRVRTSUYyZ1JSUnpEUnZTaHRjMUhwc0RoRkxMckJ2QlMzNjVaaExaTi1XVkZZTkotdzg0N2FXSzdBNV9kdk1pcF80dkVpRU1TUkJ4R0huVm5OZmIyb3pRRV9VMEpkMmJRSkpUNnVQUVdTT2lmYk1EYXJfQ2lHSEx0Z3p3aXNiMUZyZThPU05IZTdwdURzNjR1UWQtVjZKQmhER2ROd9IBuAFBVV95cUxPS0gtRlBvWlRSYmJ3NUYwT09CRDB6a2ItZjRiWThCUnBtOHU0Z2JpVlk3YXlUc3BjY0J0R2hUV2FqUEdMUk5ZakU1SXJlZ3BmTFRneXRhcWxKU3BDcUpRY2hkN3VQZWh6ckhMbXlQVFUxSnVsSmowQ2JsR0ZZSUFQMDNZdXpoMkNleXk1OGFXOXpScGlVYnp0SjRKX0d0VFFKTG1PWGR4R0VBMEZraTBwdVN1Mjd3SWhI?oc=5",
+  "CoingraphNews/23787",
+  "https://decrypt.co/384997/baltimore-sues-two-bitcoin-atm-firms-as-crypto-kiosk-crackdown-spreads",
+  "https://news.google.com/rss/articles/CBMid0FVX3lxTE02WHNRMmpZenlfaGNXZVlPUURTeWFRSkN3RDdxTHY3bGpNN1VQb1BDUXM3eDM4YVBaa21DREMzUmVvSEo4Ylhmb3RnZV80SExXQm53VjZTeG1ZN0NQZ0ZFcTBDR1UzMEVzRm9VdHZmamh1NXJCSFlV?oc=5",
+  "https://kotaku.com/nioh-3-samurai-rebellion-final-dlc-team-ninja-koei-tecmo-2001008463",
+  "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbTFKczExa2ExZDFBS01Ia0FkeUFsSXI0YWJhV2tpdkFtdTRvWUUwQWRZOEtqT3dXdVJZZkV5dlZVc2oxNGVtVUVFcWE2T1dJOUxHVFRhMmczVE4yMVdvOTN5LTRSdThXc3RLVXlHY2twbE0tMG54X3loWHpGXzVjRDRIakI5MHotNjNXbk83bWlXTEVoS3czSWVldFhDVUFNSER4WXhjRk9meURaUmxDM2pkejlpa1pCcnBBYw?oc=5"
 ]
