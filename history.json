@@ -1,14 +1,4 @@
 [
-  "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVVpDakFfZ3Uzc3lXdUxZQWNDOEY4X1F1VUc4V2JPencza3h6ZXBFQkcyeF83RVFObFBQd21rRHdxbWFrZEt6NVpBdS1tak9lbzJOVzN6YVF6YWtnUFRhaTdtOFZPVWFZbHlJUk02bjh3TTB4eXRXWkxqM25mRlBHOElFSFFKQVhXUzJUSHFPNWxvVGVhM0h6VTVKamRIamZaWDFz?oc=5",
-  "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSnl6VGxiVWd5STVsNzBqdTBLS0ZGcThKbVhxdE83QldkdUNTdEw1cjdOSV9IX1ZpM0ppd2llaWtVdlBJcnVxVGk2MzhOUmhoOFViV1dIcUUwajdVNXhMb0xkcHZ6TlBmX3AwUUlZdTJpeEJPdHMtM3M5c1lwSVd4UG9aeW91cklyOW1jQTg2bkZjQkN3RVZPU2t0c2tVMUJDT3Y4bDhmMA?oc=5",
-  "https://decrypt.co/resources/what-are-hash-based-signatures-cryptos-back-to-basics-quantum-fix",
-  "https://www.videogameschronicle.com/news/fanaticals-winter-sale-has-started-including-big-discounts-on-the-entire-ace-attorney-series/",
-  "https://kotaku.com/how-to-get-started-in-silksongs-sea-of-sorrow-dlc-2001007912",
-  "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSmVyQkhUbjNHYU1vbFJJM1JJdlNKelF0VWdaUUd2VlJTMEo1WHVoQVlzQ2FOZXlzaDFxcl9GV3lUZHI1MWNaOUE2TU9oQlVHVnBNSHlFV0VBa3JWbTB4Nk9OUzYzOTdBVHl4T0F0UlNmMTlRNEZUcW9JRzgxSF9hNEdQTHpKZVNDQ1NQeE5kd01RU1dSOWZPY2lPaTlCQ2stNV91NTFfRm40UHFlelBlX2syM0pSUXFGQXdCXzJUU00wUdIBxwFBVV95cUxOaXpkbnphXzNLOEE5S2lPTGlfbnk0eDh5TEhfSnRzMFFMR0pqOVZWbzFkZ3puVUhmTXVIUFpPckZRQUgyVVE0N0FsOHZNaTB5SGZvNV9uVnByZ2NXVFdweEtSME5USmZadkhja1EwVFVyT3k0b3dnM0N4UzFIV2k4aWQ3dGdzanptZ3U4QVBIMGRHaG4xVzlKU01HcVd2Z09zdS12bnJWWFR6RXZ4UzJFQk0wNmJVUERSSENQZDV3T2UzMFBWMUxB?oc=5",
-  "https://news.google.com/rss/articles/CBMickFVX3lxTE53UG5IZDRua2NRRTgzWUZYSzFpQ25ONTlBaGJaT0JxUnF4ZUsxWnpOZDIwOXlkNURubTU1ZUJOeFdDak5Wem9EMTVpc19mSnZNenVVRnB5WEg3enkzTWpkRHM0OHExa1hKWHJVTlVxZUhrdw?oc=5",
-  "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTEZkMkxxTXBjbE56RXE4QjFFVHJtaTFibTlTa3BxMUg1clVGMUlmS181MkdjRkdGNDIwZzJUSk45d1BTM2M1TF9vc0JCOHlTcEJBM3dwTTVLM29aVnEwY1oyNFVQdDdmOWl1cmdQSUkzS29kanAwVXoyMklnZDZNM1BnUGlST0dNdWdRaU5POWFjZlBBYXA2U2hza2hvS0djcXJobWtzUW1xOFNaWVhfc3gyN25ubGpFMFBLbWtNQXRpSjg?oc=5",
-  "https://www.aljazeera.com/sports/2026/12/13/man-citys-appeal-over-breaches-of-financial-rules-to-begin-on-monday?traffic_source=rss",
-  "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQN2k5aEo0dVgyQXlYVjFPY25weGZvd1FsRzZKNlRTQnNoV1FRTTRka1lVRHRxRmtJUUFobk9JVC1RbWE2UjdyUXVzUjN5cVZYd1NId3g3YTd3RWRrZWJ5SmdjUGYtYWFTNkpOa0xDNjZQTXh5bmM1dGNuMkdYS1dPTVBkekY4ckdqQWprRUNNZkFpRTlJQ3pVNGxDMlZieEI1Unh5bEp1UUE1VWtSQzZlNjZ0aHdnVHJHR1FIQjNfTFV5RElYVElpVw?oc=5",
   "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdVNjd2hYeXBNTzJra3hGOVVkNnRTaUprWjR4czlkTWZFTG5wejJiMjAtNVBxQ0VkZURWcU1xa1lRZUdoWWlQdEV6RTN3UzBWaklnTmhJcnJUMzFKUE5VbWd6anhXMTI1NWxQS2RjalBuMDgtVFI3Yk1nTVh5TmtfTWVKN0h2aHJ0Rkk3aFNTSFZIOVlvbE54TDJ0TXRoOEtFMERwQXNxMFhhdXhQX09EWUV0RnA4YmpoSlVDTw?oc=5",
   "https://www.rollingstone.com/music/music-features/jagger-springsteen-stipe-anastasio-irving-plaza-watt-smith-1235675300/",
   "WatcherGuru/16738",
@@ -498,5 +488,15 @@
   "https://www.videogameschronicle.com/blog/podcast/podcast-was-that-the-best-game-awards-yet/",
   "https://screenrant.com/scarlet-witch-most-powerful-mcu-feats-ranked-darkhold/",
   "https://screenrant.com/superman-man-of-tomorrow-reshoots-frank-grillo/",
-  "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZGZJeDZQZGRsTkNTcjh5YkM5Z1dkOVd1R2dJbVF1Nmg0UWtXeHZxcm1vZDY0aVRUQjNQcmc2NU1LWTMwc2x5UDQ5LXJ0QU93YVlKOUNGeC1DM19hSDlCTjJwa1NfdHA5VEgtTC1MbEVxamZHNlQyNG9pazFQRlR5U3MyT29hVDAycVZZWklISVl6aU1xbnMwdFlMQzN2bDQxZ1g1bkY2bmtIaURIazZZdUpHMHJDcEU?oc=5"
+  "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZGZJeDZQZGRsTkNTcjh5YkM5Z1dkOVd1R2dJbVF1Nmg0UWtXeHZxcm1vZDY0aVRUQjNQcmc2NU1LWTMwc2x5UDQ5LXJ0QU93YVlKOUNGeC1DM19hSDlCTjJwa1NfdHA5VEgtTC1MbEVxamZHNlQyNG9pazFQRlR5U3MyT29hVDAycVZZWklISVl6aU1xbnMwdFlMQzN2bDQxZ1g1bkY2bmtIaURIazZZdUpHMHJDcEU?oc=5",
+  "https://news.google.com/rss/articles/CBMimwFBVV95cUxQOVpjY1FhMVprVXJ4eVhVQk5YdV8zMUJ1Yll4LVNDS3FkdkVCdG1ZNXNsN1ZueHlPZVZHZ3RvX0pkc2ZieHNiUXlCNklUQ2dvVlVidFR4SFVLWHEyclpqVzB5dUVOZFIwWFBPOEVPbWxLbXExaEkyaVpha0hjcVR5WFpiMFNia0dSRjhaRkIwQzJIcElxVndjelIwcw?oc=5",
+  "WatcherGuru/16730",
+  "https://www.aljazeera.com/news/2026/12/14/elephant-deaths-raise-alarm-over-kenyas-shrinking-wildlife-habitats?traffic_source=rss",
+  "https://www.rollingstone.com/music/music-news/gerry-roslie-frontman-garage-band-the-sonics-dead-obituary-1235675281/",
+  "https://www.rollingstone.com/tv-movies/tv-movie-features/jerry-maguire-cameron-crowe-journal-1235669527/",
+  "CoingraphNews/23793",
+  "CoingraphNews/23801",
+  "https://www.videogameschronicle.com/guide/should-you-shoot-halifax-in-gta-6-kill-or-spare-him-in-dubious-provenance/",
+  "https://collider.com/a-charlie-brown-christmas-secret-weapon-vince-guaraldi-music/",
+  "https://screenrant.com/ow-to-train-your-dragon-2-remake-valka-change-cate-blanchett-dean-deblois/"
 ]
