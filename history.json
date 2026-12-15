@@ -1,13 +1,4 @@
 [
-  "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSmRwbEh4b2NDZVc3a2NDMDdhbDlNRzZ3dDFXdlh3NTBJQUJGc1BlSDNKbVVFVGtjMzZxaXJjY0tUcWxQOUxUU3ZZblhEWGVWa1lBRnBZdDBWQ09QY1ktT1BYNDZzRENaMUN6ajl5bDNFNl80bUViWVhKR2lUNW12cFl6d3B1VDhEeTh4SEczbE4?oc=5",
-  "https://www.aljazeera.com/news/2026/12/15/netanyahu-mobilises-supporters-against-israels-new-eisenkot?traffic_source=rss",
-  "https://www.rollingstone.com/tv-movies/tv-movie-news/marvel-patrick-stewart-tribute-avengers-doomsday-premiere-1235676180/",
-  "https://www.dailymail.com/money/buytolet/article-16367855/Landlords-sign-government-database-starting-today-face-7-000-fines-dont.html?ns_mchannel=rss&amp;ns_campaign=1490&amp;ito=1490",
-  "WatcherGuru/16778",
-  "https://www.eurogamer.net/epic-games-cco-grand-theft-auto-6-feature-not-out-of-reach-ai",
-  "https://www.eurogamer.net/star-wars-knights-of-the-old-republic-remake-no-ai",
-  "https://kotaku.com/square-enix-will-allow-ai-assisted-submissions-in-new-indie-gaming-contest-2001008735",
-  "https://kotaku.com/sony-file-two-patents-for-ai-driven-lighting-solutions-for-future-gaming-hardware-2001008738",
   "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWUs3N0RyQUlmQU5qdW8xN2YwSHNaNmhmSDBzMUZaMlV6YWF5SnpCX2Z3UHNtQjNzV0I5R210N1lKRVNpRFFCNVU5aWR4cmc2Mk5CU0JaUkN6eUZHQ1E5NzAzV0dHMDdJNEhFbGNvbHhZOUtpbXVSLVo2ZmdqR0otQzczSVBJcFM5LXpLNE9wTjNab2NnY08wX0hXZjJhRkZVZ0FNN2xB?oc=5",
   "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo?at_medium=RSS&amp;at_campaign=rss",
   "https://www.bbc.co.uk/news/articles/c5vg2j7zp4mvo?at_medium=RSS&amp;at_campaign=rss",
@@ -498,5 +489,14 @@
   "https://kotaku.com/danganronpa-2x2-spoilers-leak-survivors-killers-murders-chapters-2001009418",
   "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPWjAwUHBKdDhCNEpKRDNBNGQ4WUEyZF9fZHZTX0tnWnc3Vm5GTHV2YW5aNGxkc1A4VVFFaTdyaGJrekhjblFpZEVOM1VDSUFkRE51NDBIazJONlp6M1dYYUdYbHBORXQ0dTF3NWVReEdlRWY1aW51NTc0OHNjRDNHRWhqN2w1cUNPVG1vYmpRWWlsZFVBdTR4RWJaY3M2cnpmbEE5ZnNLX1lXRUJCR1I4cWF3LW1tdzZZRW9fY2Nld1NvVkY0OUgyNTdCX2tHcTFXc1pxRjhLRDg?oc=5",
   "https://news.google.com/rss/articles/CBMif0FVX3lxTFBNUEF6aGNVOUJkMEl3VXRWaG8wWWx2c0hWbkZ4a3lDZ18yTVNCcm43ZFU3WUtMUFFYQ1pWNlltZzhFN0ZTZ0dHMUpLZEtFN2ZrZmFRNDhGcTJiYS1Za3dVbEdrRmJzQ0ZqTzZydmVxcFh6cXlLc0phaktqN2REWGM?oc=5",
-  "insiderpaper/46532"
+  "insiderpaper/46532",
+  "insiderpaper/46533",
+  "https://www.aljazeera.com/video/inside-story/2026/12/15/whos-in-control-of-the-strait-of-hormuz?traffic_source=rss",
+  "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNkpvMXllMFZQc3h6WlJ2di1wbWV5SnRpY2I2TmNQU2JWdFlibmZWRzNZeDlHU1dac2d6RTY2aU5Dc1phbHdWTHVyQjh6a1gyVVhlTlFTWWRNS0lkMG1kdFIyNWhITWFnczQ2VkJMU1lyX2trQXZPWlpzUHdveHd0U0VPVXBUaEpMTGIzQg?oc=5",
+  "https://variety.com/2026/legit/news/broadways-galileo-musical-closing-five-weeks-1236975845/",
+  "https://news.google.com/rss/articles/CBMie0FVX3lxTE5HbTJ0SVgyN05sZHJGb2oxRnQ4eDJxaV81TTZySTA0VlVYMWtUVEVKWlBQeG5WcHUxS2s1eDV3UDE1ZEVPTk9yenJzQk1xZ21qLUMteVhGcmVRWWxpaFVwYVVnWmdPVkJMdFZjU24yZUJ0VDhLOE40WmxERQ?oc=5",
+  "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbGF1QTlrWjlfS2FBTnZzb0tZMTBpbHVPcDltWkgzNTJzc3I3aVNiRFoyTVJyYkJyZmVqRk41b0VpVS1pWjFSaWpNUElLSndLRmRTR2pPT1YzZFFvV0hKSm12cUJOWmhWekc3dTRLSTVJRE5rajdEdjFlTXVTYlhwcg?oc=5",
+  "https://kotaku.com/overwatch-tracer-wedding-proposal-emily-girlfriend-sierra-gay-lgbtq-pride-2001009415",
+  "https://kotaku.com/roblox-is-forcing-ads-into-mobile-games-and-devs-are-furious-i-dont-want-this-crap-2001009394",
+  "https://www.bbc.co.uk/news/articles/ck792p1rv0xyo?at_medium=RSS&amp;at_campaign=rss"
 ]
