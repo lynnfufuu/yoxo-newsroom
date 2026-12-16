@@ -1,15 +1,4 @@
 [
-  "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQNWVwYnc1UjdNdzczNGRnU0tFdWE2QzZEdWNSZ0x0WnpLaUszWV9Ua0dVamNxOXNHZTFuWjRoQncwRGpLcXU2OUpnUU91Q21fRmhwSUMtREFxMHpsdXVwWHNHNFdFQlE4emdrTVJPdVlpZTBvaVk2Zm5RRENNR3VPUlNUOUUtQ3g1a01HNzBJakVJWWFXYWJ1X0ZJWHUzVldIcjFOWVhGVEJ2WE5CZmVYSVZhc2RzZXQ2OTN5cnhpSk03VW8?oc=5",
-  "https://news.google.com/rss/articles/CBMiowFBVV95cUxNS3N0ZGpuQjVBN1RwLU9RSHNKdS02NEUxZUI4QW1NQi01SVRCLTk2UUtiSE41TnE0ajV4OTZuSnhwaWc4anR4dlAwbFBpUWNSZ1VtRng0bjRqc2ZIX2dwanEzdjdObE5sWER4a2d4QVhGQ2ZxN3kyQl9nTDZ0YkpYYkQtM29MWjZYRUhUSUs5cGNZT0txZzkwV09KT1J5VWdxN3Br?oc=5",
-  "https://decrypt.co/385147/morning-minute-will-clavicular-save-bitcoin",
-  "https://www.gamespot.com/articles/the-witcher-4-developer-isnt-worried-about-appealing-to-everyone/",
-  "https://collider.com/highlander-the-original-screenplay-comic-4-cover/",
-  "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&amp;at_campaign=rss",
-  "https://www.bbc.co.uk/news/articles/c3x29wgd4rewo?at_medium=RSS&amp;at_campaign=rss",
-  "insiderpaper/46537",
-  "insiderpaper/46538",
-  "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQT1BUc1o5TEJMaXBDZFdENVhLdlFRRXVCdnB3TWNXdXVsZHZyYlZpT19uazREdVY2NHpMT21IYmV0dUNFZzBoYmtRT2VSdmViU1c2bnYzdTBfZGtXTEZWTVYtQml3dDJtZVlQSjBUSko1XzFlZElPcFlNQXlYdmZma3dFcTIxdkFWUl9N?oc=5",
-  "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVHViSXJJOUdYVGJ3bVpsVFo4VFc3c2JrTUlNd3gtOWY5aWRWb01kOUVRdG16elItM2dZd0hucUxyYW5yZ1E5OGJMWGRYQXNNb2RMbnRUTG80TEUyZERhT1pBcFlBRkJpM1lwTDZkNXpFM1JJckVvNmVILTVxX2JCVnZMRHNzMWMzR2NyRVVKN2QyVHFu?oc=5",
   "https://www.aljazeera.com/news/2026/12/16/could-regional-rivalries-widen-sudans-war?traffic_source=rss",
   "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVWhsazFYOHRqOUtuNVdvZWh1eVFhRTlwRmZCWl9VanhFX29OTzI1bGlMalpSYmFSTkxxOHZGZWY2em9ocXRZY3dsamh1YTFibDJYeXdUejZwZjcxVU8xZUNUSFVGdWRIMW1pTVdBdHVUVHpTdWVJbmNmNjk0YXpMRkZzZmhqbkZlQ1RNTUpUQ0xNS2l2VjZ6MGFzN2NicGRwS3hmWEtFVUh3QQ?oc=5",
   "https://variety.com/2026/tv/news/timothy-busfield-sex-abuse-case-refiled-1236976160/",
@@ -498,5 +487,16 @@
   "https://www.videogameschronicle.com/guide/gta-6-chapter-2-mission-list/",
   "https://screenrant.com/video/avengers-doomsday-review-a-step-back-from-endgame/",
   "https://kotaku.com/star-wars-knights-of-the-old-republic-remake-game-awards-saber-geoff-keighley-2001009926",
-  "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQbDA5N1d0SHdsMUlXdDAtOGdFZTdaMks2VUhRbVdBQjdnNjNzNmg2TFE5RmpvdXNHeGtSbXRMclBiZjBESjVKLVpIeTYxQVlXZ2Y4SlZGZG5NMzRTZE9sNlJYNFJzdXVBa3psLXVCMDhkREtobGdoUGFvdmItemw4TWdZYXpFQWdWejdzS1AtZVNjS0ZqblRRMTUzc25nSWZkcEVQWDktVE5RVWV2OEhJckpoNnhCa3NOaVZrY3QwOWZINXFKNmY1ZDVJRUlzbDdyVEM2T0xCbTVTZw?oc=5"
+  "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQbDA5N1d0SHdsMUlXdDAtOGdFZTdaMks2VUhRbVdBQjdnNjNzNmg2TFE5RmpvdXNHeGtSbXRMclBiZjBESjVKLVpIeTYxQVlXZ2Y4SlZGZG5NMzRTZE9sNlJYNFJzdXVBa3psLXVCMDhkREtobGdoUGFvdmItemw4TWdZYXpFQWdWejdzS1AtZVNjS0ZqblRRMTUzc25nSWZkcEVQWDktVE5RVWV2OEhJckpoNnhCa3NOaVZrY3QwOWZINXFKNmY1ZDVJRUlzbDdyVEM2T0xCbTVTZw?oc=5",
+  "https://variety.com/2026/music/news/tinashe-breakthrough-year-popstar-first-grammy-nominations-1236975377/",
+  "https://variety.com/2026/film/news/avengers-doomsday-bad-rotten-tomatoes-reviews-concerns-wall-street-analyst-1236976551/",
+  "https://theintercept.com/2026/12/15/fisa-domestic-spying-freedom-caucus/",
+  "https://www.rollingstone.com/music/music-news/dolly-parton-posthumous-honor-military-veteran-support-1235676928/",
+  "WatcherGuru/16801",
+  "WatcherGuru/16803",
+  "cointelegraph/73963",
+  "https://www.videogameschronicle.com/guide/gta-6-vice-city-retro-easter-egg-walkthrough-rewards/",
+  "https://kotaku.com/thief-the-dark-project-remastered-looking-glass-nightdive-studios-2001009885",
+  "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNam14Vm1iMS1ZYWE4Mzd1cy16UUFXMlF5dS1Bb01mUE5MS2ZyT2JRMXFMdk9ZeFp0eFhXYjFOMFBMVWRHbktTWjhLUWRSTk9ZQUpILWh2WndGVTlxbTc5MXlxU0p2R1pBUUxjcTRsMXFLb1hrU1lycEt3TTZzQXZZU2pObVRQTGFjcWZBVjRMTGZueDF2eGtjLS0ydzJheF9PdktjTXJ2MUhqRjI5eDM4NVhLel9oRWhhb3IxUzR2UENLcnFQcnFUWUxxLWd3Z1R3SG5F?oc=5",
+  "insiderpaper/46564"
 ]
