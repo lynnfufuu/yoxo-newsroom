@@ -1,14 +1,4 @@
 [
-  "https://www.eurogamer.net/halo-movie-warcraft-tv-series-skydance-xbox",
-  "https://screenrant.com/heat-2-robert-de-niro-neil-mccauley-recast-stephen-graham-al-capone/",
-  "https://news.google.com/rss/articles/CBMibkFVX3lxTE4xcjRoNDI1emItRE14N21Xdkdxb1lkWnpXQjNnWWtSVTBwSHRNd25pWkg2NWhFaWJlRlpXcUlfNEZqRGlyanh2RG9WcDIzSTBSSk84a2JrZHdGNXRMQWdNUkNSdkNYcjZmNlQ5LVhR?oc=5",
-  "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZ25nenVsZVNhZzl0M3ROeWw4Q0hIVVZCV0VHVmtrZmZmREI4TlBrR3k0OWUtTENEY0Z0MU8zbVlxZzZEVk1NLWl5T3VLeXhTUE45OFdGNHNsaFhfdzMzelVUSUVUbnFlYjRTUm5ZYWVNcWxYTDk4dVhYc2ZDbktYcmV1eU80MG9LbTJ6NVVlM3phX3Jra3RTVEdZb3l6bVEtNlpMRnV6OUNoSmgtZzZoQzB6bXFJZWtf?oc=5",
-  "https://www.politico.com/news/2026/12/19/jd-vance-booed-hecklers-turning-point-01222004",
-  "http://www.democracynow.org/2026/12/17/headlines",
-  "http://www.democracynow.org/2026/12/16/american_peril_scott_kurashige",
-  "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWHBLUGotTU91RkhiSU43Sm51ME1vVTFfMEFmaWlvdENibXVVMW5tcWVhOVg4Znc3RWNPay1tQ1dfV09uX24zUEJ0REdwWWNRS1EtOWNZbkphbGZrQ0dYQmxBWFJYUkxVSm9wMVNEb2xxX2lEWmp1MzBDbF9hRHhoNUlhRndlcmJ2ODYyNWRwdVN0M2dCM3QxTTQ3Z1RvemJqV1UtNkJCMEhSbGJSdnc?oc=5",
-  "https://decrypt.co/385392/13-years-ago-bitcoin-meme-born-who-still-hodling",
-  "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdk95MXpWN29fTUNmenBQWl9tSXdnWUdLbzYwMTZEdlhHRkpSMW1DWVlZUTZEcmRUdUpYbmtfbFBNSDU0VWpFS3ZBdHg0aG93QjR5RWpNTFBJaXg5OEc0SVA3QTNqZDJ2S2ZMSDRCUjd1WTJjUGtxRXRuOXdTbVdoclJseHNFU0VQTUZBdDI2MVFpSm12cmVqaTJPY0VGbG8?oc=5",
   "https://collider.com/keanu-reeves-john-wick-3-parabellum-leaving-tubi-january-2027/",
   "https://news.google.com/rss/articles/CBMie0FVX3lxTFBFeWF4cGRwYUg1a1hoMVo2VzZEOUdFVFc2XzFaZkw1T05RRVlEMThYWFFaaUxJZVhOSE1IdnFheUVzdUR1dVkzUXZLV0JxbGxsZjJyek0tVEE3Sk9Ja0s5eDZMWnFiNEtrQkM1LVNsbnpnaG1rOVEyVGczVQ?oc=5",
   "disclosetv/22443",
@@ -498,5 +488,15 @@
   "https://www.gamespot.com/articles/new-halo-movie-and-warcraft-tv-series-announced-by-skydance/",
   "https://www.gamespot.com/articles/spligate-dev-teases-new-games-after-last-projects-failed-and-they-wont-be-live-service/",
   "https://screenrant.com/jake-gyllenhaal-road-house-2-sequel-mistake/",
-  "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&amp;at_campaign=rss"
+  "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&amp;at_campaign=rss",
+  "https://news.google.com/rss/articles/CBMilAFBVV95cUxOajBXWFA4akFmbTJjNEU3ZWppSzV0elV1UW1jdE5fUFFGNkF5RzB4eDhqYUhFRGhGUTJwR1J5dWdFRDhRb1RJLW9tbFBTdWFJaXRmeXBUMU9XUWFXbXBXLUIyT3pfZ0ZzNElLYlV1cnJwbUI5N3pJVXRYaFR5X3BrN2hndk5jY3Y0Y0JJSm9RQ1JlbTVK?oc=5",
+  "https://www.aljazeera.com/video/newsfeed/2026/12/20/us-border-security-chief-vows-to-ramp-up-ice-arrests-next-year?traffic_source=rss",
+  "https://news.google.com/rss/articles/CBMixgFBVV95cUxNZnhjZkc1V3ZMdVY5MWl3N1VZak41aWV0cXE2aVpkZDdUbzBuNHJPR3FkRGIwUjdGVldhYVBKSzZaNnc1YVBSQnZ1ajM0S29IRkRTUEVJYVgzMDVNOUY5ZlhRdDhuQmFSWHV1SGV0OTVCSnBvdG51cHkycm9JWUxoOVNHcEphVzRmM2RiUmRVdjFMNGdMWEQzREs5UDJDRWw4ZXF6bWJUVmc4dGZ0djFzMDRMaTdTdXdLVGctZjVzblVUSzRVSkE?oc=5",
+  "CoingraphNews/23796",
+  "cointelegraph/74013",
+  "cointelegraph/74020",
+  "https://screenrant.com/blood-meridian-adaptation-robert-eggers-hopes/",
+  "insiderpaper/46600",
+  "disclosetv/22442",
+  "disclosetv/22453"
 ]
