@@ -1,11 +1,4 @@
 [
-  "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNE43MUY5dVllMUw0LVZOYlJrX0FHczNnSzJiZzA4Vl9XMXMzMm5kN01VbUVBMWxYQUxqRGpvY25LOWFwQlB1UnZPMmtQYVJuMkU1ZTN2cWRWTXBZX1p6c2NESmMxUXVIaFBoMDhXT3ZEX3cyZzBOb291c3liV1hMS01sbUlzVVFaVXdkSGRXRkdYMS1ZZmlHU28zbldfVThockNBQzY0cDRPUQ?oc=5",
-  "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSG5ZVzMtUWQ3akJBd21BU0FNTlBKYW1KLXA5X2NnN3lnbk1kblBCcW9wZzNqMnFYZE1KVFplMGRaR0dQZU8tOGFVYzdRbDl5OVZMWXVxb0FsTUpfQlhQb0VkcG1tM1ZqdEVBb19RNDZGMVVMZWRoVzk0SFE1Wm1zM0U3bXVRUQ?oc=5",
-  "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMVN1T3ZuTlM2X2RrcmF4SmhIdzdvaDZuRUEwSzBaZnRybDhBeERvS2NuTk15MGg5cHdpbXJfLWVIdGFrcEREU0Q5a0VYUy1RM29YRktXelFWREtTTllVMms4T0RPc0V1REdsRV82WVlJWXZxcVFIQjJEOXh0ZnZLVGRCYlJ2WE1mSEVxN0NyT0FHNUg3M29tRnVyQ3lUVWU2N3V4a0pwYnlqUQ?oc=5",
-  "https://news.google.com/rss/articles/CBMingFBVV95cUxPQlpkTDVOMEtkMWhBWXJGVE54NEw1M0d3a0ZmbERiSlJ4WjJubWlSdml0amlONi01aDdTWDhua29oWTQzdUVqcWViTjU0eE02ZHk4a0lXV2NPdjZVMGNHeVd6SEdGaUIyNDdzTjB3RWh3TjZEdG53dHhVcENOY3JMX1NDSzJmNGJVd0ZrbU1YeG1xblhEUXhMQmh4aXpvZw?oc=5",
-  "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaFdtSFctR2hhWlR4N3o0b0lsUEJxc2tKZ2l4TG5UaFd1VW5KZWJNOVVvNm85clljdlBraVdpRXk3bUFGbEFQUWk0Sk5pLWw1S0FnVTZXZ0J2Z3lhV2xmUUtzMTdpOWpJWnM4WXIzcnpVRVZlYlA0ak5KUDJYMnNqOURycHE2dmRSY1dGR09BS1d2ejBFMHlQblMzNll2ZjRQQU8wUmx3?oc=5",
-  "https://theintercept.com/2026/12/18/hegseth-military-religious-god-oath/",
-  "https://www.dailymail.com/news/article-16386895/RICHARD-KAY-Chris-Smith-Chancellor.html?ns_mchannel=rss&amp;ns_campaign=1490&amp;ito=1490",
   "https://decrypt.co/385574/tom-lees-bitmine-hits-5-of-ethereum-supply-with-latest-eth-purchase",
   "https://decrypt.co/385562/morning-minute-are-satoshis-bitcoin-preparing-to-move",
   "https://decrypt.co/385569/an-orange-dot-for-christmas-strategy-triples-weekly-bitcoin-buy-with-68-3m-purchase",
@@ -498,5 +491,12 @@
   "WatcherGuru/16930",
   "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVlNOdk9IdlgtTEJCdjdhNXVtcWVUQWN0Zmh5UHNjbmZzbnhaYVJSYldWdDJHYm5lUFM4eHFYZEVxN1hIQ3drYWU2Qnd0ZUFYb3hMekhXc25XcnRSeEt6MXJuX2o4UXBGcHRJSnh1Z2dNaUZyVlBLMGZVdmMtdEhHZWtaS1NhS2FoVDFsUVZNUlNZREY1X1E?oc=5",
   "https://screenrant.com/dune-movies-trilogy-ranked-worst-best/",
-  "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOaFRMdGt1YnhhSzZyaW4wVkxodkNVZ1UwN182bmVMVlNGbmVBdjNIZzBJY2VxQ2JTbjhiX0NxcEM2X1BIWGxva2pCMTY5dVp6LWlleEhodVZZQlFZcWQtVTQwaFhIOE9DckxKNjZiWFE5R1dWWEYxaG0teVZTX2FrYjJIcDNwM0JpMFVialpEQ19obXY0YTFFdk0tdHFfeGk3ZF9wQTd2N191bi1KbWdwVDJVb2Z1SGV3RTZuclNXdnQ0NlhRbW45MVBWWFhyLWs5dEZlYWdQX09mUQ?oc=5"
+  "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOaFRMdGt1YnhhSzZyaW4wVkxodkNVZ1UwN182bmVMVlNGbmVBdjNIZzBJY2VxQ2JTbjhiX0NxcEM2X1BIWGxva2pCMTY5dVp6LWlleEhodVZZQlFZcWQtVTQwaFhIOE9DckxKNjZiWFE5R1dWWEYxaG0teVZTX2FrYjJIcDNwM0JpMFVialpEQ19obXY0YTFFdk0tdHFfeGk3ZF9wQTd2N191bi1KbWdwVDJVb2Z1SGV3RTZuclNXdnQ0NlhRbW45MVBWWFhyLWs5dEZlYWdQX09mUQ?oc=5",
+  "https://discussingfilm.net/2026/11/29/new-on-peacock-december-2026/",
+  "https://www.aljazeera.com/video/newsfeed/2026/12/22/israeli-student-says-hed-rather-be-a-nazi-than-an-arab-in-school-debate?traffic_source=rss",
+  "https://www.rollingstone.com/music/music-news/taylor-swift-travis-kelce-monday-night-chiefs-game-nfl-1235681544/",
+  "https://decrypt.co/385599/doj-seizes-48-domains-behind-po-wealth-sharing-crypto-ponzi-scheme",
+  "https://www.ign.com/articles/on-the-heels-of-gta-6-fable-picked-the-perfect-moment-to-return",
+  "https://kotaku.com/the-best-video-game-characters-of-2026-2001011732",
+  "https://www.animenewsnetwork.com/news/2026-12-22/yaiba-samurai-legend-season-2-anime-to-stream-on-hulu-on-january-9-netflix-on-may-15/.245106"
 ]
