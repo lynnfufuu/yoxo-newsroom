@@ -1,14 +1,4 @@
 [
-  "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdENPTl90aDNrSFN0S0ZUVnhTVC10bjlac2JyUEIteGl4dzVQZFF6Nm0wTFgtYkVpYlF3S1h0Ny1OZTVudUpobEdwdmx3SjRWTkpUR3FRS0lxeWh2V29WakJ3VGRvdDJ3QVVrQWhXRFVMbG1wZjZLNzhDVXZDdUNSV2hVTTJCaEdaTnh2bg?oc=5",
-  "http://www.democracynow.org/2026/12/21/headlines",
-  "https://www.aljazeera.com/news/2026/12/23/lebanons-ex-pm-among-more-than-50-accused-of-murder-over-beirut-blast?traffic_source=rss",
-  "https://news.google.com/rss/articles/CBMixwFBVV95cUxQSlUtb0xsQVJ4cFNJRW8tTmpHRURpNjJ2bXk3R2xIUWsxNTVJQjhpSXRqTTlxbkRYd003eVR0QWpWRFdGTTBOY0NJRjhPem1uM19iZHh1eEMwYzNiMjVQSndINFI0M0RxZWljX3BnYlJlLWRxUGZxaFpUa25UdFNnbkZnVnF6ZTJJZk03Ym5KOGZIOVgxSkZEdUY1T0UtWVdpRW1NWWRFZjVBUWJPSTE5eTJJZk9WbWlTZWZjdkl2M3gtS01pRF9B?oc=5",
-  "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZGhNMjJlR3BPNC16dEVlVUN5MlpiQVhUaWFsWERaX3JUSEJSTU1NLUhxYmZ3NzJoUkliSVVoR2xFTDJrV25JRjd5Z2dqUUU2WXNDenotcDlMcTVPVmVZQkRxWTU0RHFhQ0pGdExDbVlRYW9OU3doWFgtSGRqdlZnSGpkMU5pcGxtMFE?oc=5",
-  "https://discussingfilm.net/2026/12/08/painter-garrett-warren-interview/",
-  "https://www.dailymail.com/news/article-16387703/Home-heart-NOT-Britain-Meghan-Markle-really-misses-California-considers-Montecito-home-despite-moving-UK-pro-Sussex-magazine-claims.html?ns_mchannel=rss&amp;ns_campaign=1490&amp;ito=1490",
-  "WatcherGuru/16923",
-  "WatcherGuru/16941",
-  "CoingraphNews/23805",
   "https://www.eurogamer.net/destiny-mobile-spin-off-shutting-down",
   "https://www.eurogamer.net/mass-effect-universe-gameplay-leak",
   "https://www.gematsu.com/2026/12/story-of-seasons-grand-bazaar-shipments-and-digital-sales-top-one-million",
@@ -498,5 +488,15 @@
   "https://screenrant.com/road-house-amazon-mgm-marc-toberoff-legal-battle-report/",
   "https://news.google.com/rss/articles/CBMiggFBVV95cUxOOTF6Y0o4M08wTGh1aFc4b1VsRDRfT1N4QkdiQjJodHlJd2dxLWlWMXE2UERFaU9GVXpwU3R1TW5KYkFYTVdMaFdKM2l2VHhxTnk3emxfdVNzVnk0S2U0ZWpvUkRJUXlqSU9wTm80RFpxYWdNZnZfYUE2a015VE4yNEdn?oc=5",
   "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPbldmZmtBSXl4eXlQeVBvTzVGRkVWQkR0VDNMZ28zZ285Q0ZQanhrSjF5ZnhyU2ltdTRhUTBpc1o5NHJlY1BqN3Z0VnQ2LVd5bmstSENna3JqVDV6ZnVHODUzVWVsdXdEbEhPRWYxdU9nLUpVNXBnaEdVTEZ3YzI0TmhJY0RCVFRiRVV0aC1xT3VUV3Yya0tkUWxBSXNVWU5IZjI4N1BncEJWaF9yRHU0eEx5VVNScVAwTTZZQWg1bjJoUFg1RU5uMnVKMmFxb0ZvQ25sdlNjR3didw?oc=5",
-  "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQYVpvYjdmUlEtdFdfQ0w4akRCQTk5ZU01VVgtU1pqZmFuM3R4OWFtTUd1ckpMYnk4S2EzZk1IaUNjMVJVUjVKSmN6ejI3N01sUkd5aFZyVjN3NWJ4Qk9uSDEtZFM5SkNzNjJtUTF6dVg0c05xdWVCdTVtU0ZYelhtQm96Q3Y1dUNOZ1ZFNGJZbGhJU182SzBVSjdGMXc5ZDRiQTNvdEZzNUlqWURxQXZxU2pmTS1xSzl4c3ZVd3Jzd09qYXFOY2ctaU12YUVZS3FZNmNkbmwzSGlxbm5Wd0s4MHZTTUU1OUQtMFNBRFN3TQ?oc=5"
+  "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQYVpvYjdmUlEtdFdfQ0w4akRCQTk5ZU01VVgtU1pqZmFuM3R4OWFtTUd1ckpMYnk4S2EzZk1IaUNjMVJVUjVKSmN6ejI3N01sUkd5aFZyVjN3NWJ4Qk9uSDEtZFM5SkNzNjJtUTF6dVg0c05xdWVCdTVtU0ZYelhtQm96Q3Y1dUNOZ1ZFNGJZbGhJU182SzBVSjdGMXc5ZDRiQTNvdEZzNUlqWURxQXZxU2pmTS1xSzl4c3ZVd3Jzd09qYXFOY2ctaU12YUVZS3FZNmNkbmwzSGlxbm5Wd0s4MHZTTUU1OUQtMFNBRFN3TQ?oc=5",
+  "disclosetv/22458",
+  "disclosetv/22459",
+  "https://theintercept.com/2026/12/23/protest-banner-nypd-terrorism-investigation-mamdani/",
+  "https://www.rollingstone.com/music/music-features/grahame-lesh-interview-grateful-dead-lost-songs-phil-lesh-1235681720/",
+  "https://www.rollingstone.com/music/music-country/brandi-carlile-emmylou-harris-interview-podcast-1235682484/",
+  "https://www.ign.com/articles/after-major-leads-departed-the-studio-platinumgames-boss-has-no-regrets-confirms-project-gg-on-hold",
+  "https://kotaku.com/heres-the-status-of-50-mcu-characters-after-avengers-doomsday-2001012381",
+  "https://www.polygon.com/epic-games-store-free-games-december-2026-download/",
+  "https://www.polygon.com/final-fantasy-resonance-action-rpg-accessibility/",
+  "https://news.google.com/rss/articles/CBMivgFBVV95cUxOa1R3ZUlYUlFKRm4zLXhjN0NoQTlBQ1NRekZKNUVuUzdWQTh4c3BGOWZLeHp4YlE0OWJzR0ZSUkE3enY5VW1pMGhES2FLaW1ocXFzd29MbTZTYWlMTUpJWndZcVVscGFpZWlNUGJtSG8weFV4UzBlOUxTa0NORXg5a1ZfNFdqSFQ2RndsLUo5OFRvUmpLZ2NJNXA1cXo1NHRmVFlWM3Z4R0RwdkV1b2sxSnkycGJlUWFqM0JIRlp30gHDAUFVX3lxTE1MT1hmYW1IS3gzQ0FBWEQ0QkwycTk4bVdSdGsyVFJwSF9pNkRsaEdNcEtpNl8xaWJvMzdTLXh3cEdiU3gwZWQ3TUp3QmExOTZKbXNRel9lNm1vMHYzOUc4djNuQW9sQ2FVeGhTNnp2VmtwSmhBaHRmY01ucm5YOU9VUUpyaklNMDhqUVZQRXV4T3VKTGNhUEh6YTRScUJ1NHJoZHRsNkVIS3NNZHlTcWxna3U5Z2xGVm9CdUZpNlZHWkZfTQ?oc=5"
 ]
