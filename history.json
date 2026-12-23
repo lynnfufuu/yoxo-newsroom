@@ -1,13 +1,4 @@
 [
-  "https://news.google.com/rss/articles/CBMiggFBVV95cUxOOTF6Y0o4M08wTGh1aFc4b1VsRDRfT1N4QkdiQjJodHlJd2dxLWlWMXE2UERFaU9GVXpwU3R1TW5KYkFYTVdMaFdKM2l2VHhxTnk3emxfdVNzVnk0S2U0ZWpvUkRJUXlqSU9wTm80RFpxYWdNZnZfYUE2a015VE4yNEdn?oc=5",
-  "insiderpaper/46641",
-  "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&amp;at_campaign=rss",
-  "https://discussingfilm.net/2026/12/16/rogue-one-10th-anniversary-star-wars/",
-  "https://discussingfilm.net/2026/12/10/the-game-awards-2026-winners-list/",
-  "http://www.democracynow.org/2026/12/21/nyc_jailscraper",
-  "http://www.democracynow.org/2026/12/21/headlines",
-  "https://theintercept.com/2026/12/19/death-penalty-richard-glossip-final-sentence/",
-  "https://www.aljazeera.com/news/2026/12/22/iran-undergoes-another-shutdown-amid-energy-woes-flu-outbreak?traffic_source=rss",
   "https://discussingfilm.net/2026/12/08/painter-garrett-warren-interview/",
   "WatcherGuru/16912",
   "https://www.eurogamer.net/legend-of-zelda-movie-trailer-nintendo-direct-sam-neill",
@@ -498,5 +489,14 @@
   "cointelegraph/74074",
   "https://www.gematsu.com/2026/12/sonic-racing-crossworlds-dlc-evangelion-pack-launches-january-13-2027",
   "https://screenrant.com/macaulay-culkin-home-alone-sequel-cast-joe-pesci-not-returning-report/",
-  "https://news.google.com/rss/articles/CBMib0FVX3lxTE1qOTdyUUw4OTNCWDZncVZrcmJNRF9XdWdwc1Q0TFFYaDlYZkhMSWEwVUpQc04xSzd6TFhKZkJhdkhHOTFzUTZuejdXRlhqb0pzTHcxNTVwTkVsYzNvbGJxd1RWVUFxZEU2YzJ2T3BmNA?oc=5"
+  "https://news.google.com/rss/articles/CBMib0FVX3lxTE1qOTdyUUw4OTNCWDZncVZrcmJNRF9XdWdwc1Q0TFFYaDlYZkhMSWEwVUpQc04xSzd6TFhKZkJhdkhHOTFzUTZuejdXRlhqb0pzTHcxNTVwTkVsYzNvbGJxd1RWVUFxZEU2YzJ2T3BmNA?oc=5",
+  "https://news.google.com/rss/articles/CBMiogFBVV95cUxOa2MyRUt3bWljZDZYWExJWGt2UVRkQWJfYVl2ZlZmV042ZjZEejNYUTMwcVZOTDNXVUJiNE9yOFUtZS1pb3NuRzIxVWNmeHlSTTFKbGtqTHhSU2F0cm5RQXAtR0JWa2pPRzlJYmRvMUhhWVJqTlhZNERfMm81UnFJZHlTZXhDUGdlTThwY2drLTRYOGVsRXFrbmVXSkFfVWpvZVE?oc=5",
+  "https://news.google.com/rss/articles/CBMingFBVV95cUxQUks0akZDWkFlSW1ybmVVMUM5aHllLVZFTGVXQzJjRlYxb094UVk0djRJX1pxMU5rcjFZVzFEUVRTYzk4ZGhBdE16VnRtbjZmVXdCUWQ1ZWZ2THAzZnRTTndaZkJOMmYzUENuUFRjcXMzZGppV2JZYjdyR2dRNU5HaEFpS0ZmcjI5ODhEREtxRlA0d0lZRE4ybjNxOUktQdIBngFBVV95cUxNekJMRnpjT0FuZ1QyWVpMUmxuTGI1aEFZVnFWV0FiNGc4UUtqNjNadV9NR1huczVsYkRiTUE2MjBCTVY0Q3l0YlhJLW1CYnQ3RUpNQUY1SFRXeG5aMHpsWkZ1OUw0UWFKM09MbGdvdC1aLWFkSS1xNnAteXJ3dkZMOFlFX0NUQ3NPWnZZcXBBUkhnSF9UZUdUMHRaVUJuQQ?oc=5",
+  "https://theintercept.com/2026/12/20/trump-abortions-eeoc-matt-zandi-vote/",
+  "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRENGR3J6YVhQRmtSbWp6QUNpT05vMTdqTm5hLVVjQWU1emRIbEJmaVNBWHB5ckdwTXdLc2dpUkZtZnl4b3FhN2RWRGVGR3o0NWQ0bXJfUHZKa0FiNVhLQUVmWVdTTDZ5aEdHOUxoYzF6cFQ0b3EydGFaOHRBQjhlSGRXWGt0WTNVSHhZeHpCN2NDXy1vMVFrSHh1eXM2bnY4NU9UMVpzNkQwQWg0aWszNTdYdUt0cE1NWGR3?oc=5",
+  "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMGZRU3p3VUlRaEZNZUswOFpUdGowV2N4YzhrbXVuSkVuTHdGN3ZRUk1yYzdBY2pfV1RkdV93ZjlISy00WnQ0VWxWWGx2N2tVX2liOFdsQVo4cW91ZFNhQ3BOV3FXOE9vaVA5YWhUVEc0S0RUdkVJbkxtektLbkFtMXpKSmZfc09MV1pUYnFOeUw5LUxRLTNzZGZpZGx6eWg2TXNINHVibVQ4cVpScHBrLVp4MWJMVHJ5?oc=5",
+  "https://decrypt.co/385515/top-10-best-performing-crypto-assets-2026",
+  "https://www.gamespot.com/articles/lady-gaga-wont-sing-in-the-witcher-4-but-youll-be-impressed-by-her-presence-director-says/",
+  "https://screenrant.com/avengers-doomsday-tva-cut-opening-scene-explained-eugene-cordero/",
+  "https://news.google.com/rss/articles/CBMiswFBVV95cUxQaXBwMUx0d2F3MjJCaWRGRHpwYUJjNl9lR1VOVmsyb0ducFFObThuckNmSHpnNEpTWEFMSHJPb08yS2cyWVl2WVYzUUxQaTlrbXpSQ0ZWNkp3OTdIRTQ4aDJzOFdrN0swWnJJZnN5bGozaXZEeE4zZUdWMjNWSFNHbXE5b3JyME1qcUhjRjBBQ3IyZ2p0VGtPOF9QR2YtVVh5REpLdWNVQzVObjQySEduWXRSUQ?oc=5"
 ]
