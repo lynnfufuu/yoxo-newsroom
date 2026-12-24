@@ -1,15 +1,4 @@
 [
-  "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUnBxM3h2aVdZNkxOb2ZpQmhqa1UxWVBBUmZjVzhfZTlNNC1vakZGT2QycmFGZkxhelh4YVNlbVlyQVplb1hrQ0JfZk90WVlHdDB2YjNDQVItU0ZNU1lpTVdpMGVQSHR2YWJfalRkRVJmY1FyemZNbnFMMkFOa3Y1OERBc2xKb3RMd3ZfSUhla0Nodk5LbllTZ0wtU0NFYkJvYnZuYktJcE4zdTdvVnQ5RUF3?oc=5",
-  "https://www.polygon.com/petit-planet-cooking-recipe-list-ingredients-unlock-how-to/",
-  "https://www.animenewsnetwork.com/review/father-i-dont-want-this-marriage/volumes-5-8/.244339",
-  "https://www.animenewsnetwork.com/news/2026-12-23/ghost-end-of-night-anime-film-new-video-clip-highlights-cg/.245163",
-  "https://www.animenewsnetwork.com/news/2026-12-23/how-not-to-summon-a-demon-lord-ult-anime-reveals-returning-cast-staff-2027-debut/.245164",
-  "https://www.animenewsnetwork.com/news/2026-12-23/latair-the-earth-anime-gets-2nd-season/.245165",
-  "https://news.google.com/rss/articles/CBMiuwJBVV95cUxPYVotLXhySkdpNnczLW9KUWRpS0IwRi12NDBXV3NQcHJ2Tkh4WExfLU93OGRUc0VQZEtnQU14YWhrSlFkZFdycVNmTGEwOGpBSXZ6b3pjWmZiQWRFcXlSS19zTkNWTWRaNWl6TkxGeTU1MEhUVDJxRVFVa0w1eDlBbWtCRzNpXzQxWWxsbHJFTVNnNGx6TkFST3hMOS1JQ0o4OTBVM09WMmFLWUZlZUVlV1E1UGZZWlNsLUFTb01ua0FkM2JFNDItRDQ5ZHhVT0dQcTlTZ1JNMjhNalVvUkpLanFXRjk4WENIdTh4WFFRR21ZNEFkRjFPLVpPNUNoS0YxV2dxSlMwNHRKdzgyVmZrcWt1RjNPSWFsbk1ELS0wX0xoN3RBYXkyUWcxbkVVNUFUSWtwZmJqMS1jRVU?oc=5",
-  "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&amp;at_campaign=rss",
-  "disclosetv/22451",
-  "https://discussingfilm.net/2026/12/15/avengers-doomsday-review-marvel/",
-  "https://variety.com/2026/film/news/where-to-stream-clint-eastwood-movies-1236983821/",
   "https://variety.com/2026/tv/news/lance-henriksen-chris-carter-tribute-millennium-reboot-1236983312/",
   "https://variety.com/2026/tv/news/heated-rivalry-season-2-smutty-sex-1236983842/",
   "https://variety.com/2026/music/global/spain-eurovision-song-contest-2027-1236983764/",
@@ -498,5 +487,16 @@
   "CoingraphNews/23807",
   "https://www.eurogamer.net/crimson-desert-switch-2-pearl-abyss-new-mmo",
   "https://www.animenewsnetwork.com/news/2026-12-24/the-demons-are-planning-something-good-anime-teaser-unveils-more-cast-and-staff-april-debut/.245201",
-  "https://www.animenewsnetwork.com/news/2026-12-24/ghibli-park-to-expand-with-nausicaa-of-the-valley-of-the-wind-area/.245200"
+  "https://www.animenewsnetwork.com/news/2026-12-24/ghibli-park-to-expand-with-nausicaa-of-the-valley-of-the-wind-area/.245200",
+  "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeDVZVVBzbW5oZmR1d0RLVExBSDlhQ0ZESXlMYm1fMzQ3QWZKdWFSb3RaNjV2VWhMZnJ0a1o5Sjc4S0xhdnZob2RTYTkwNUYxdGx5cUdKeElUVjNhaVFRYUgyTEY4YzFqMmt1N3hyRWVsR3pJbnpHVWZTQXFGb1V3MzU5LXZZbEtEcWdlS3Q4a0w4UGFMR2ZNNkRnb0xtd1B3WnlF?oc=5",
+  "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRTJIQ2ptaVhfYXUtMWV4dkpWVU5QTWlCejMwb1k4N1FXWnBpb1FpMXFOUTVIS3B1R1RWRTZBWERmSi0wZ0RpUHpMYnFMYnkyRWZJMktwbUdMWTYyeE82ektfYy04N2dveXJLM1dfbkYwQjN4eFhwcll4akg2NFpnam9wbXdHUU13RU1wYVM3VWh2S05n?oc=5",
+  "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPNm5RNjZuT05vOTdsaWI5VUhYT0JZcEFlTjBHSng4TVU4VW9rNjd5VGgzZnBKZU9WbGsxZFUxZG5CY25ZdDJJRW1selZvTjJKUmtqMU8yZ1lZdl90NXd4aU9fdjVYZ2RaMVZKTDR4RmdfZkVXLXVZUzl4RzVuRklUWWJwbGZWblRkOFRUU0c4WF9xWVpsR3hoNkYtWDJBNWV2Zk9xa3VQTkpCc3kxYWp5Wl9QbVAzc3pNd1EtTW5aNHEtdXI5TFVob05SUkp6NHhUNWZBYzVsSQ?oc=5",
+  "WatcherGuru/16944",
+  "https://theintercept.com/2026/12/24/fisa-fbi-surveillance-violations-trump-secret/",
+  "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdGRoLUY1anFpMVI5aFFQcG5RWG1EaVZBWnltaFNjWWNPRmtaampod2RaaUNySERoS2tJdC1EeE9RZm5JTDUybVFjRDM5bGQtX19TUnBUaTBmeGlfSWNaSnhPMGstZktFMFJ1OHdOS1dQM2JGM3liTEhwYTBNYkpQbjg5cXFuZHFUQWo2Sk5qRDB5QQ?oc=5",
+  "https://www.videogameschronicle.com/news/nintendo-reveals-the-first-trailer-from-the-legend-of-zelda-movie/",
+  "https://www.eurogamer.net/fortnite-ftc-settlement-refunds-v-bucks-dark-patterns",
+  "https://www.polygon.com/disco-elysium-final-cut-steam-winter-sale/",
+  "https://news.google.com/rss/articles/CBMif0FVX3lxTE9qSUwyN19YT0RZUTA1YzMzY3FEb19EeG85TlA5aWFKWXUwSUJsOUNQX3h5MGQzZlJBcUE4NHh4ekpVVW41U3hHbTBNTmJ3Q05oR0NoUHYyOF9kN01IRTFKX2pTcDdjWnZZclVwdWt4Sk1YSkhWYV9GUkY0WW5LVlU?oc=5",
+  "disclosetv/22462"
 ]
