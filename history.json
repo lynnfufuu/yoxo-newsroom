@@ -1,11 +1,4 @@
 [
-  "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&amp;at_campaign=rss",
-  "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&amp;at_campaign=rss",
-  "https://www.aljazeera.com/video/newsfeed/2026/12/26/king-charles-warns-of-technologys-potential-for-harm-in-christmas-message?traffic_source=rss",
-  "https://www.aljazeera.com/video/newsfeed/2026/12/25/ai-disaster-deadlines?traffic_source=rss",
-  "https://variety.com/lists/harry-potter-tv-show-cast-characters/",
-  "CoingraphNews/23814",
-  "https://decrypt.co/385031/the-year-in-bitcoin-2026-war-and-cryptography-threats-scare-investors",
   "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZm5OeENaZGFtNXBfRDY2dWg0Z185Uk9NbGlBWXJlOHNjaWg5NmtDd2k5SUZkUllpWWFfTWYxblV2Ni1jN2QwZWluMVNxR1Z2bDRQbExkVHBhQ3JVWXZhbHRCa1BTVWVzTmZQa0lGVmpwR0ROelZ6NDAxN2oyTnVmLVJDRVZGcEdfT0HSAZYBQVVfeXFMUFROOHNja1UwS1lVRm9KUHVVdFIxanVSX3RSRUt5Q0ZZcDIzakJic2QxeXVVVExyUFI1UXIwbS0tZmxza2wtOWl0ekx2OHZPMmtwQ1NMYW9YVC1SM28yTmF3WFVNdnI3aFZpNFE0R2VpVzZoZWxYaWkxb1RWc0NJV0hsWDRfczBJZDUxZVZlMTlzVEkyZ09R?oc=5",
   "https://collider.com/harry-potter-series-jk-rowling-review/",
   "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&amp;at_campaign=rss",
@@ -498,5 +491,12 @@
   "https://screenrant.com/about-time-best-21st-century-time-travel-movie-leave-netflix-january-2027/",
   "https://kotaku.com/tokyos-many-gaming-christmas-lights-are-cool-but-exist-for-a-reason-2001012919",
   "https://www.polygon.com/jumanji-open-world-movie-streaming-release-date-vod-netflix/",
-  "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZTZEc3lmUDZENGdJMzl0UGpuYjVsdUxLdEp2OUJmZmxvV082Z0VUQnMzZlBsUGRZeloyWUdxUVIweUU0ZDctd0VlMUVzTVdGeW14YlBqemctZnFXN196RnZNNTBqb2FqaDUxOGFDS0NyRDE5cHVmbTlKMWNPUmlXdE05bHZlZ18ycDNldjZ5VnZaejZyME1NR1I3U0x1b1pWRENtd2Vxb1RHM3lKODZJZnpyYnBGcHpVRlVJalBDcGk3bnBTYmJBSk9CMk5lZw?oc=5"
+  "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZTZEc3lmUDZENGdJMzl0UGpuYjVsdUxLdEp2OUJmZmxvV082Z0VUQnMzZlBsUGRZeloyWUdxUVIweUU0ZDctd0VlMUVzTVdGeW14YlBqemctZnFXN196RnZNNTBqb2FqaDUxOGFDS0NyRDE5cHVmbTlKMWNPUmlXdE05bHZlZ18ycDNldjZ5VnZaejZyME1NR1I3U0x1b1pWRENtd2Vxb1RHM3lKODZJZnpyYnBGcHpVRlVJalBDcGk3bnBTYmJBSk9CMk5lZw?oc=5",
+  "remarks/6731",
+  "https://www.rollingstone.com/music/music-features/2027-mile0-festival-lineup-preview-1235681680/",
+  "CoingraphNews/23812",
+  "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOUjZteXpPV2pCVzlEcFFYdUhfcXVKQmRnemVsTEV4SkRLQko1TWlySVJxeHpYeDA5UUpzb0k4STVfQ1lqcUk5TEtSWGVweVF6bmtJTTlRWU1LNUhVOFYxT3pBSVhKRjg2WTJ1cjVOaXl3aDZpMkRPWF8tZFR2d01kQXh6N1AtMjFZVHlKdXJyZmFXNEtVMnFNXzVuVEtXQ1JYdGQ0SUlZTmpzdnB1LTFIVjVoSUE0Q00wSXNYcXZ6aGdJOFNtUTdrNEZNTDJvRnJLM2FleHdINA?oc=5",
+  "https://www.gamespot.com/articles/a-lot-went-into-making-onimusha-way-of-the-sword-sound-so-good/",
+  "https://www.polygon.com/final-fantasy-7-rebirth-no-promises-to-keep/",
+  "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZHdoRE5PSlF2enB3NktrNm5Nc3UxSjA1c0tSZFpJenhsOHlBQnhkeXN5NVFnSmpadkE2aVJVTElQZ1RWT0JZUHFsckhQVzI0OHU0ZlBFUEZvUG1tX3Z5LVlSODlCMDhOMWhITE5WV1dGclBhczYyUFVwRWs2bHlfRi1mbTdrTnJBQkFDQ0NzOTUyMHhyZ2RxVGItRlhqblNuVnpn?oc=5"
 ]
