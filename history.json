@@ -1,15 +1,4 @@
 [
-  "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVmN4RzB6RVN1LVNURDQ1bUM4WnRiMF9wRUl3Z1JFeGh0MEwzNlplV1lsc08tb3FZRVRBX2J4SUxxUkxhXzdoWnNfeDJ2anVBczhnUHhJTWNvN0JMdl9xWmJXZXdQODZXVmlCYkZwWjRENnZzTWthUEhfUkNMOC1hc251WWY2Z2VWZ3VzX1ZtS0hQVHBGdE1oZ1BrVzdPMlB1d1pNMGcxdDczMlNoMS1CWkZydm9YNHM40gG-AUFVX3lxTE5CY1lPTEVnNGR2OHhGZVhHc3gxWnFySEdlT0VmZEprd1NLY0gwVmRiOUpRYnJuZ3N6SnBPODhJcXpfV040OUlEVXVWY0lwcnFFcEE0OFRTUFdlVXhITERfWHpNSXpLVkx5S0JNQVo5UnBkWF9XbF9tWjNMelB2bVZiSWp4a3BneERvRHJreGpodDNRdDNtamFNRk5FWDExMkc5dmx5dUF3QUphWUlhaHk0dEtFbUdFQzNJdkl5OUE?oc=5",
-  "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLXV0V3huN1N0cWVfNklNNnVPd0hjTWNGdldyd1I5TDQ4aEpqbEJhVGtfRXBRbG5IbHdsaWttQVo0VUpzU0dENUxqSFBMcU1UVTkyOXVJbGptVkdET2RGSXlHMkwySnZSbzNHa2x2MnZ4Q0xDSDZISVE4bzh3QkQwRmpoakMzdUlRcm5kLWl1SGxGSDNYeFNRVUluRHJBVnowajdqLXdHZEZkSUI1X1JVZzhILXBmVy1pb1E?oc=5",
-  "remarks/6744",
-  "https://news.google.com/rss/articles/CBMirAFBVV95cUxQenZGUnBXVGdzeUowbUQwb0g2UEM0eDllbDRqeWUxcDNwNGFtQmFWYVk3U3loaWxMckRGbkh4X1ZjVXh4QjdZOHpqX3BteDM5U3I2OTdmRmZSM1d3bml3VnZhaC0xN0FKMkNXcnEwandzdFFGNlAwREhabFpQZHota211VXVYQzJKM3dKQ0ExS3lqSUNJY3ZITXBKWGtWa25ocGZubFZob0hFelFa?oc=5",
-  "https://www.rollingstone.com/product-recommendations/style/best-boxing-day-2026-sales-deals-promo-code-discounts-online-1235680899/",
-  "https://www.rollingstone.com/music/music-features/2027-mile0-festival-lineup-preview-1235681680/",
-  "https://www.dailymail.com/news/article-16390567/Harry-switches-country-origin-US-UK.html?ns_mchannel=rss&amp;ns_campaign=1490&amp;ito=1490",
-  "https://www.dailymail.com/news/article-16389645/Cambridge-Universitys-chancellor-vice-chancellor-quit-students.html?ns_mchannel=rss&amp;ns_campaign=1490&amp;ito=1490",
-  "https://decrypt.co/385522/year-in-dogecoin-2026-doge-gets-wall-street-stamp",
-  "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNYy1zd0UzeVBTbHR6cERldTNQaVF6c1pjZmxqclhJVW1FRng3aGpPa2ltaGFkUDVmVklVcm5uM0JQdUVYZW4tYlU5M0lFeFVPMGxqdDZRNWxCRE1JZmRkUWFWQ3EtTDB3cWV5VjZZRTdTTjVCTzhlbGdobTRkZ2F0OEZIdXBjLXFIc2xNMWhZTElpSm80UWNDNlpDLVpCRWZQNUdhZDdad0hCN1FnSzlDVkNOcWFzam9UUDRza1llNFdpS1JTRGZhODB3d0lDVGVvbFJrR2c4US13b0gt0gHiAUFVX3lxTE1tQnlkY1dadVpNM0tyYkNZS1Rob0JKYVNZc1NDUVlLYTEwbXpFcWYtQnFtdTlkanFReHg1Q0dELUNOck9LQy1STkhWR1cyQ0ZSeEZOUG1mRXBhT2pRNDNCTXBpZDlFcFVMZEpYVnd4c0liRWJXWXprb1g2R0xTc0tyVVJYOWNmNGNwbTlOVUpmNS1QY1llQnV3SkpwVFNha1poQTBKRFppNTROU1V1UUZTbmZxb1U0Qks5UUFuaTNNQ3B2LVpVQWNINjBwd2xacjhMTmdyUmJHNXdFbDlVTWpIWUE?oc=5",
-  "https://screenrant.com/how-to-train-your-dragon-3-live-action-remake-trilogy/",
   "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaUpJOFBJNFV2UWtiM3dodmg4RFBiYmE1YTFMNGs1NEp2WjNUZEpILTU0QU94ZnloWjVWXzVybXVFclo1cTgzVzE3cno2Q0NjWFVLSU1aZlowYVpCRU9fcVVyQnBtal9vMUNIdmw3bDBXRzBnM3FjMTd4MlB0TTI2aDZOWWZvQm0tMlA1ekluUlRwWU1WOC1XRTdVbUFYRmY1RWs1N0NrSzlta1U?oc=5",
   "https://www.politico.com/news/2026/12/22/buttigieg-south-carolina-president-2028-01224483",
   "https://www.politico.com/news/2026/12/22/mcentee-fuentes-president-2028-01223758",
@@ -498,5 +487,16 @@
   "https://www.videogameschronicle.com/news/merry-christmas-from-vgc-4/",
   "https://www.eurogamer.net/hollow-knight-silksong-second-expansion-steelslayer",
   "https://collider.com/best-fantasy-books-2026-ranked/",
-  "https://collider.com/most-unwatchable-thriller-movies-all-time-ranked/"
+  "https://collider.com/most-unwatchable-thriller-movies-all-time-ranked/",
+  "disclosetv/22466",
+  "disclosetv/22467",
+  "https://www.politico.com/news/2026/12/21/vance-private-meeting-young-gop-activists-01223270",
+  "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSzg4dnY5Q1ZscnVvRnZKZ0NaVXNiSHdDZ0RhWGhrOVlWcTdyeUhzMlQ0b0dWVUctVWZMdU9FX0NibHJvUzJkaUJaX29xZUxMek9GTk5aOS1lekpqMnQ4amVlejVLczQ4ZW0tZGdNQzJIR3pWSlVFSzVEc2xfbXdmajZ4eVJOYVRCSnUxV3RlQkkzclZYVzVXeHFtUkZ0Vk5vSHEza3BpQU03amxGQ2pKRC0tVzRjdw?oc=5",
+  "https://www.rollingstone.com/music/music-news/rapper-tiakola-cameroon-21-killed-stampede-1235683939/",
+  "https://decrypt.co/385526/every-ai-tool-you-need-2027",
+  "https://news.google.com/rss/articles/CBMixgFBVV95cUxNcFF2QmRDdndkQWtCRTZ2TFQzMWp5SldFZkdlV1pvZ2s1eS1SMDQ2eFRkYUR5T2NiaGZsTmVDTUp0LVpRQ3docTl3U3V5ZW9KOG0tQ0tzWWZ5RFlMZlRWRndOVGtyUkREdUxuUGN2M2E1bmphb1RJQk5HcTlscEJPOTVXSzJWSTFjWjdMT1JHYUJfZTlCSGF5VTFWUTFPanBMMTBzTXFJcXNGNHEwUm5GaC1yUVMxWGpQeW5uT1BjWGpwNHFsbGc?oc=5",
+  "https://collider.com/tracker-season-4-return-2027-cbs/",
+  "insiderpaper/46682",
+  "insiderpaper/46683",
+  "insiderpaper/46698"
 ]
