@@ -1,12 +1,4 @@
 [
-  "https://www.gematsu.com/2026/12/zeverland-launches-in-early-access-on-february-17-2027",
-  "https://collider.com/zero-ad-jim-caviezel-box-office-loses-1549-theaters/",
-  "insiderpaper/46739",
-  "insiderpaper/46752",
-  "https://news.google.com/rss/articles/CBMic0FVX3lxTE5JN1JqdkZxalV5LV9DdDRPNkJ2cFhtSVZ6WWstbW1qVVM1SjZrM0xxT3J5T21IY0sxMl90WHJDeU0xSFE5a3NfMXFLLXpNVno3eXdvZ0swa244YVBXeW1PN2ItVDM2dDF4dlB0WURMdkpkLWc?oc=5",
-  "WatcherGuru/16973",
-  "https://www.politico.com/news/2026/12/22/buttigieg-south-carolina-president-2028-01224483",
-  "https://www.politico.com/news/2026/12/22/mcentee-fuentes-president-2028-01223758",
   "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRUR4QWFfdW5wVnc1bnl0MHljMW1DUWxiWFBvejE3REdfaW9Rc3ZGcGZQZXo4dHdfZHJaVDZUYm0xRTdxMFpxYnAwekljUG1ybVdMQkkwemlPWGwtaDZXQ1ZqMTZUU05oNllDZlRsOHZyMmdIUW13VEo5a05DWHMxYnNDRkZVcDJsVVhqZjNHSU9LYUZ3Rk9r?oc=5",
   "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRHZTTDZwZlJkTE1rNmp2RERaWklCTmlLZjhpVE05ckFVVVdrX2lwa0JnTzYyRVVQUUxFUlU2dzgwc3VJNFJxNDI3d0JKeER4ME95RVZSak9IcEtYOVgzV0l1Rzl6eExsUE5SSUJDR1dwSXpzSy1tMURmd25lTnRDS2kycllWbGMwQm9KVEhxTDRzQlRVa1c4LTdzUG1sdk5BdFpyTmJNR1VKa3pzanpQX2l0ZFlPbDIwZmpRYmVMajVnQWIxNGFzVA?oc=5",
   "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSlh5eEo2bHQ0Mld3ZDNIa2lNNDFYZ3R2VDRyT2R4b0NtLWMyTjdHeEZ2Mm1CNDYyV1NJaU1WQlBRdVBrcnBmSGE1TnUyVVdtam1JZ0FSZ2JDc21USnRaV2lFRmZ0WHhJbTR5TmdSMDRscGNOcXIyLVg5VGUtdkpwc016YUUtenBPQVVpRkwwb1FqVEtIcmEzSktoMWdyVGRfT2dDT1p6aW1kMU1OTm9qVUhmX2VBRXVScVhYUkd1aw?oc=5",
@@ -498,5 +490,13 @@
   "https://www.animenewsnetwork.com/review/psyren/episode-10/.245335",
   "https://www.animenewsnetwork.com/news/2026-12-29/mihona-fujii-launches-new-pappara-legal-romantic-comedy-manga/.245314",
   "https://www.animenewsnetwork.com/news/2026-12-29/ippon-again-creator-yu-muraoka-launches-lacrosse-manga/.245328",
-  "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSGYyN3AxUTVZa0VqS1ZYR2FoTTFWcTlJbHROVkdJYl9kaWNwZnQ0N3J0SXEyd2taQVJHVGtMdnlwM0dXVVV5ck56dWx0VGZQRlkwM3BGNTN4ekwtMTZqMUpnaWlYNTgtRWZZcjVMZ0hLTl8xY1o0LURLR0lqNE5NSUVmRW9QVHVhTF9OYXdmZVV2NGZBZXFuQTd4U3ZKTS1NWmVpYU1n0gG6AUFVX3lxTE1WbG5yZzQyZ3phdzV4bWR0ellYT3pkNlpNcTJrOFR1UldIYnFlR2tYYnZzSjc4WGN0bTVXZ2ZIUVpjYnVDaWZUanBFaUV1RUJ1U2VZcm9HX2JJM0VjcXRqT3o1WWJoS1NyOUFDeUppcC1NMmEzMFVBMV9xT1NkMkVIRm9icFg2U28zY0kwbm9BTndaVndlTXNiSUU0NHhMWWx1bUxhLURKODhFRWdkQm00OTV0N0FET09tdw?oc=5"
+  "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSGYyN3AxUTVZa0VqS1ZYR2FoTTFWcTlJbHROVkdJYl9kaWNwZnQ0N3J0SXEyd2taQVJHVGtMdnlwM0dXVVV5ck56dWx0VGZQRlkwM3BGNTN4ekwtMTZqMUpnaWlYNTgtRWZZcjVMZ0hLTl8xY1o0LURLR0lqNE5NSUVmRW9QVHVhTF9OYXdmZVV2NGZBZXFuQTd4U3ZKTS1NWmVpYU1n0gG6AUFVX3lxTE1WbG5yZzQyZ3phdzV4bWR0ellYT3pkNlpNcTJrOFR1UldIYnFlR2tYYnZzSjc4WGN0bTVXZ2ZIUVpjYnVDaWZUanBFaUV1RUJ1U2VZcm9HX2JJM0VjcXRqT3o1WWJoS1NyOUFDeUppcC1NMmEzMFVBMV9xT1NkMkVIRm9icFg2U28zY0kwbm9BTndaVndlTXNiSUU0NHhMWWx1bUxhLURKODhFRWdkQm00OTV0N0FET09tdw?oc=5",
+  "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVUNTQ19BSTlhamJIMTZqVnQtZkR4eTNRUFNLSlpjcWFvS1FRS0JxSGJlQlRvRS1JaFk5eVc5TWRBeWxzNVBkZWNmV2MyUFB3dE9TS3YxLWFHZEhydHdNM1o4VzVnV3VlNjF0bDNjTVcxUkIyWXBtNl84VmhldjEtWFpmeW8ydDdRRHRpVmwzc0kzMzdqRUpqd1F3bmRDZnhM?oc=5",
+  "https://news.google.com/rss/articles/CBMihwFBVV95cUxQOUlZd0lrajRjNUpvTEJYdzRaQzFUcEk1Y2o1ejJFamxWRlJwdU51Q19fS2ZLRnpPajRnd1BOQ0hYbjk0YjlYekFBcnhaME80M1AtOUExVjFZY1FqNmJWTWVaYmstS2Q5b0phSjBVV0k3UzNpZjd5WVEtWXJITEFJN0M3NkxVdnM?oc=5",
+  "http://www.democracynow.org/2026/12/28/headlines",
+  "http://www.democracynow.org/2026/12/24/a_crackdown_on_all_independent_voices",
+  "https://variety.com/2026/digital/news/judge-rules-trump-media-preferential-truth-social-posts-unconstitutional-1236985660/",
+  "WatcherGuru/16994",
+  "https://www.gamespot.com/articles/microsoft-getting-rid-of-dishonored-studio-didnt-surprise-bioshock-creator/",
+  "https://kotaku.com/avengers-doomsday-joe-anthony-russo-directors-commentary-track-2001014542"
 ]
