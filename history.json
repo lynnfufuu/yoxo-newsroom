@@ -1,14 +1,4 @@
 [
-  "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSlgyY3ZSX0pLclIzaFhpcmp2STc1Z1NQZ2M5c1J0V0p4Sy1QazFrVzhkdzRsQlFzcUhrYnVJejRHM3hoQWx1Snl1dmJraS1nTGtvQ05jRkJZS25saHNIaWdwcUFBc2MtOGFxV3FSODhsVGhSc01ieHZVclZ5RV9ncGVzSWJvVG5CSjNQTGZZd1FONlN3VE50aFo0TjFOUElvaDhpMWlfeDNzREQtUUxQVUVvTGRvZw?oc=5",
-  "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMzd3OEhHQ1JnUU9IZFo2dzBfTDJPTEUzbnBpdEtiTUNqamtoVXdoWG1weWltM29kd3lUS1Y3MENKOUhkUmRYZGNmTFVZdzdKS3ZEeDM2ZWxoWW51WTZFT2t4b0VVdXU1Wjdwdm01TldkZ29JakRieFJDZ2ZzX3o3bQ?oc=5",
-  "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNUJ5c3Q3dnlZeXVWeU5wenpFYmUyYXVQa19YMk1vbVhkMHpWa2RZY3JhX2Z0YXI2N1BtNklfZlJGbDB0eWVzM2JRMW12UXh2RHFWd2dVd2dfU05qRk5IcW1Ddjk5bExVU2Z2ODJSYmV4UjlpcDlOeUx4YVYtbUM5QXdBYWtBVEh1VDlKck1XRDJ6czRTSGZUY0M2c1lNMFVYbGJETUJtaFlfUXVaSFk3V3RHQVZxeUhsUmNpNA?oc=5",
-  "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5",
-  "https://news.google.com/rss/articles/CBMixAFBVV95cUxNeWEweTlpTnkzUU42bzFKMHlsQjBFUnJNYUFCSVBHYzVadXVONmNJVGd3bHdxcC1XSHpFODl2d1ZnYVRMYzNLbHlzbnZibldYbHhnVWFXc1hYb2RLdzBFQXJxT2FqdUhvdTgzTERmMGJvbll4UkwyQ0VMRWkxUHFoRFZYUW9XS0pQa1ktREZWSm1FSUlrYXFxOF9kekt3b0tKaXFNakJhZGVUVjVqRlFjNmphYlc2bWtxd2xMaEFMalBBd2dq?oc=5",
-  "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTDZidEp2cXJoRjJCa0NIYzVpcW5nTTc5WFJWcWt5bVljTEFHYzFBSm90dlQ0WnZJOXRlQkoyYWFJUmMzdWhTaktmS0VKSDFaYWt6aWhkcDVWSllGeWt1RzRyVjRxdTJRamxORDVROFF4SURhRHh5d1dHUHp6UWJGQVcwMXpySmxfNUNNOXpucnpsQQ?oc=5",
-  "https://www.aljazeera.com/news/2026/12/31/nothing-changed-in-israeli-violations-of-palestinian-rights-in-2026-un?traffic_source=rss",
-  "https://variety.com/2026/film/news/the-odyssey-ensemble-performance-award-palm-springs-1236987060/",
-  "cointelegraph/74204",
-  "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUFgydEhKa3NQSHZXYy1GRlFMb0ZUdHdzaHRNN3VtdmlVTzIxSlJ1T2VaSkV5b3VWd1dNZ181V0VxcjRtV3JRaTJ0dnhCWmN5dlNhandXWURYRlh0QlZJYUY4bUxZR09vSWl0TklhU1NMN1FPRC1fTDBVUU01X0Iwb1BBU2U?oc=5",
   "https://screenrant.com/most-anticipated-animated-movies-2027/",
   "https://news.google.com/rss/articles/CBMisAFBVV95cUxQaXJBYmdZaFZOS1NIaTBvMHVjdFRkTjNmam5FY1lVeW12ZU1ndTBVSmt2Vll6Sm5nWEZlREJhRnktZzBoUFgzekFOUTBsN1RPc3pVZXpidGFRdENwSWZUd0xESVBrbndvUUZPT3BTMERkLW1wNXE2SmxldktTcC1qX1BYN1Q0QTVrek1lYzlVOENtWEgwY0M2ZUk4eDBSNEptWHdaaG1uU084eHR0cWRRLQ?oc=5",
   "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSk5JMDBMN05QaDJFamFXdVpxSWJOWEtzemlJYm9CbVpiUDNzXzJNSUNqeTRJMXVWM0g4QjVsTmh4UE5ZOUxPT3dFMkFPQkhzeHRINkQyVnd3WW9mVXpiWWpBZUJiTUhiNnl4MWFmU3lLU3FXMTB1akJ4djhTQU5OZS11c1QzU05SeDR1ZjR4Mi1BMmlXV0pXTko4WFBDVVnSAaQBQVVfeXFMUFhpcWlscFhwMVFZTE1HWXlmNENvbVVnNks2LUlRekVSWTRfWnBLNXNCOTUzek5iNTF0dGt0SGdTYWlnYTF4c3N1VExsZTBYRGN6OURoMVpkV01tUVJfVFlmY2dXZ3didUdoZGNPTGQ1dU5OR0VEcVdpNDlQbUdzZDdGX1B0TlRrUm5Dcmh5cHVfNzZIZWxpQnNVVFFRUHYyYzh5RnQ?oc=5",
@@ -498,5 +488,15 @@
   "https://www.animenewsnetwork.com/news/2027-01-01/comiket-109-draws-410000-attendees-across-3-days/.245367",
   "https://news.google.com/rss/articles/CBMieEFVX3lxTFAtZHo2TTJhLXJrdXY4NTFpaVNpM19yZGwwdXEtNlhZTUZ2ZVdQS0gwYVlJcUYyMUs4YURDa195aC1wVXJOWTZldkRrdGJhWjNQYUFuT3RlZXpQRXZSV0RtNHlIdThiN2hNUFI5eFVGb1BPMnNMVTRCMg?oc=5",
   "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdUZ4QU5laGREejdXT0JWX1RsemV0ZDdEb1llYjlBcklaeEJLVFB3Y0d5QzNvdnppbEQxX0lERHVlcmpZNFN6UTRKSUFjaW1qTTBkQzZiaVEzbWY1VmVQRTlseUZlakZpWldqVEd0UUxVZERuNzZRTmRncVdmZkZYekFvLWZacHQ4dEZsSzN5Z0RwQkk?oc=5",
-  "insiderpaper/46791"
+  "insiderpaper/46791",
+  "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNR3JBQXFQTm9Cd1JvemdobEpzV05vQnZqdzZhN2J3T0I1Wkw3VTBSQmQ2UHNvY01VcVJOVU5VTFhiUmRiTnRKLVBNcEtsTWs5OTlXU2pnelN4RGZCbHhzQXpINFZBYUtab2htbERVd3h5YVI2Yk9HdkhvakZZUkkxcmxVdVM2andEa3NVeWJ6NEtXTHRVVy1pVDNidGdVMkNqaUlsYUU1Vl9VUUk?oc=5",
+  "WatcherGuru/17015",
+  "https://www.aljazeera.com/opinions/2027/1/1/eisenkot-is-carrying-on-netanyahus-settlement-project?traffic_source=rss",
+  "https://discussingfilm.net/2026/12/01/behemoth-review-pedro-pascal-scoring/",
+  "https://www.ign.com/articles/hogwarts-legacy-map-and-guide-your-comprehensive-companion-tool",
+  "https://www.videogameschronicle.com/features/kirby-and-the-world-beyond/",
+  "https://www.gamespot.com/articles/gta-6-has-given-a-spark-to-the-whole-industry-of-whats-possible-bioshock-creator-says/",
+  "https://www.gematsu.com/2026/12/games-industry-new-year-2027-cards-and-messages",
+  "https://www.gematsu.com/2026/12/zenless-zone-zero-version-3-5-update-in-our-times-launches-january-13-2027",
+  "https://kotaku.com/that-jurassic-park-survival-horror-game-is-still-coming-as-ceo-admits-hes-a-little-frustrated-by-how-long-its-taking-2001014971"
 ]
