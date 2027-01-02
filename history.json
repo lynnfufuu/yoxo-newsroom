@@ -1,15 +1,4 @@
 [
-  "CoingraphNews/23841",
-  "CoingraphNews/23844",
-  "cointelegraph/74222",
-  "https://www.eurogamer.net/playstation-privacy-policy-ai-training-personal-data",
-  "https://screenrant.com/video/tobey-maguire-s-spider-man-finally-got-the-ending-he-deserved/",
-  "https://www.bbc.co.uk/news/articles/cre339210x1ko?at_medium=RSS&amp;at_campaign=rss",
-  "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNbjEzLWVkNTZ6QlVaNHM1bzVIal90VjVfSnJlMEswRjh0OFNPbjB5Yy1tcVdCV2l1UjF0WVBqWjNueVE2cDV3c2FuWVlNYjRId0ZLMmwtTVdkSTNRQk9RT0dkVTRKQTRDVWkzZnFSY2l3alhKM3daZkdmTGxRcWhzc1dWbl9tYldBTF9sQUVNQmtqUEJQR3hXbHlQNXB3NXd4REhxMlcyXzRXbEhVbDZqMHRyZktNSklOZUdIeEJkWGx2aFZOb24zMDdRNUZrLXUyRTNqQ2IzMzRyOE5jLVZaN0k1bFU2Um9fNF8yTWxuTTBlMmx0VjJj?oc=5",
-  "https://news.google.com/rss/articles/CBMisgFBVV95cUxPR1NWWFFPTXgyWlNJRFZ0SV9rakRwQ3FXQVFCeHpYNWdrdmUyNTdYVUlCQ3N1WV8tOS00Q1VuQ1N1ZUJHc2tlWHkxN3JSNmlySGQ4T1lJbVVCMkN3MURnQk9rM0ZGR3U4NGkwMGZCeVM1VEpQR0Y3Z21yRlNQNDRjV0Vnd1dJdFlpeGwtMWk3T1NhWVZsenpfbkJNOVZVYWpaNno4eHRvdFJpODRsMnZIZHV3?oc=5",
-  "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbkRsSUxoTkd6X2dtOHhOYndMM21lTEZnYUJBd2tNaDdCUEFmLV8tNENOYUNfNlFCUkM2ZUxoSDJ0NGJFNncycXMzaVFTMUVoU0l4YzdwNnNJZ0daMk9UMWhlcXRzV1MxN1ZVNFlVSFE5RmJtaHo1eS1OX183MDZ2cWkwcTZLWGg1RmY4TGI1LTkzYlRwalZPUjFibFBQOUdPakFuelNR?oc=5",
-  "https://theintercept.com/2026/12/31/spokane-prairieland-trump-antifa-ice-protest/",
-  "https://www.aljazeera.com/video/newsfeed/2027/1/1/thousands-take-part-in-dutch-new-year-dive-into-sea?traffic_source=rss",
   "https://www.aljazeera.com/news/2027/1/1/ethiopias-pm-accuses-unnamed-external-parties-of-exploiting-sudan-war?traffic_source=rss",
   "https://www.rollingstone.com/music/music-features/adela-myke-towers-songs-you-need-to-know-1235687413/",
   "CoingraphNews/23845",
@@ -498,5 +487,16 @@
   "https://news.google.com/rss/articles/CBMihgFBVV95cUxOeExDTllPTXluU1hKRTBTYWpYcTlpRXhTOG8zbGdvQlR2UXhxbUoxdmxhTERZWUw3dTFiOS0zeG56LW5BcEI2SE9rb0t6em91T3ZmREY4RzBILVhOdU53WFhhd1hhQWVGclVya2poYXRiOW1PZXg2TUVYUkNlbzZBZktKSGtQUQ?oc=5",
   "https://collider.com/anne-hathaway-rachel-getting-married-streaming-free-pluto-tv-january-2026/",
   "https://collider.com/most-universally-loved-psychological-thrillers-last-30-years/",
-  "https://collider.com/hbo-masterpiece-the-plot-against-america-alternate-history-miniseries/"
+  "https://collider.com/hbo-masterpiece-the-plot-against-america-alternate-history-miniseries/",
+  "https://news.google.com/rss/articles/CBMixgFBVV95cUxPeUFlQlpHRGpUTmNsQ0otSW0xT2Z4R2g2TmxXLTlFbmNaS293Xzk2c1dXY2ZoNWN6UGZfSllsbmkzOUh2SC1tdVJkNkVOVVdNc3ItYlZkeFYwT1V0QkRsSWVkanJDNHpHMm9JanZsLUFjZFQ4c0VvNlg2TG1zUG12MWhmZWQyUnVSc0N4SlZpd0xpVVlFVnRFLTVVZnRYWmhiT1puZ1BVVVdEMVNJbUlVNm1iR2I0RldzQWN0M01ZdWhpOEdDanc?oc=5",
+  "http://www.democracynow.org/2026/12/30/unsc_condemns_us_strikes_on_cuba",
+  "http://www.democracynow.org/2026/12/30/headlines",
+  "https://theintercept.com/2027/01/01/nuclear-weapons-ban-treaty-ican/",
+  "https://news.google.com/rss/articles/CBMiywFBVV95cUxNSkc3bk4wQmNqZTJuXzl3VEI3UUR3TUF6V1BKNGdpVzNDSEIzOHJUTnJZU0FiMWsySkxMdUoxRllPT0xDZGJXWTc4cjhNZFpyVW1YdHNTR2dRSlVEblhicjFVd1pCdXJJTld1MV9SWnNzUEYtWHhjVC1PUXVEWmIxcFRKbW5GalhobC1uVFl6T3F1S21BM2tlMFlMYVpXcDY3Vk0wSTlsZDFpS1BrcE1ocmpMRDVfOUowMW50VGtTcmJzRndtY2w5RXlQb9IB0AFBVV95cUxOZ2t0WVQ1OEhzeGZyUGlFVWt3bjR5OGMyYWJhelcySDB0MVFGeGpYS2dLMGk1Uy1RampUTGhNNGd6NzRDWVRaY1NtVUVoaGVhd2VDNlFBUU51NEo5UlBxVGx3YVJieE1GSUpDMkUwa3dSc19EUjRUOW9PVGZhZUxjMnJmZmw5Z2tUODZLbnFVOE1WYk9DakFYcWZyRTZlZlFESDBuelNyTW84SHJoa3ZZLXpwSGpSZDFiUGs2UENZbTlWSmJqSi1BUWlENFEyVmtx?oc=5",
+  "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNGtJQWNuU2RMd0NZbnRUNzVFbFB1NnUzeWZuSGtmaFRwYk9Sa0h3LTRURE5vWDV2Y3VZU2duOEhTb191Q1F5SEpFVVFhTnp4bFc5RUw5djk3dnRzenA5M2JMYXhCWFZ5MDBOeFV2cWg5ZnhYY05VTGg5OWo3NDZZZWp2VW5EU0NFYlZaSlJRTmw1SGdIYjVETVpCbl95MGNCVjZZVg?oc=5",
+  "CoingraphNews/23843",
+  "https://www.ign.com/articles/youtuber-travels-to-real-key-lento-meets-gta-6-npcs",
+  "https://www.eurogamer.net/eurogamer-readers-top-50-best-games-of-2026",
+  "https://collider.com/the-trap-netflix-psychological-thriller-harlan-coben-meets-rear-window/",
+  "insiderpaper/46810"
 ]
