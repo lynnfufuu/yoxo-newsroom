@@ -1,10 +1,4 @@
 [
-  "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMmRfeWkyb284aFhRU1BzZC1wRTI0a2F0V0ZDU0VsOERQLUUtdThZajBNOGVOZTNUOWpkMDFaRXc2cmpKM2w1V3hOOERCQWVZdkZXSTdtQmZvc3FodnlIRkRUMEVLT2NocEpTQmVFeVRzcmdOMHpFaVRKdmJjLUJkSjB5TWc1QmY5dDJQLdIBkgFBVV95cUxNS0g1RmpCTjZkSER4TWhBZUl2OWJZRGluUGppYU9Gc2xpZGp5cExtN1pFQXJTOVlZN1JtREZndXN0MHRrZVM4c2tNMlptMTA2VkFoZ2M3Y3E0MG9reElPWHVnNzhqRnFRQVFJUHg3ZE51TnBha0pxOVBkc1NhTEZPaHJOVHFCLVQ5T0hpVjRfS0V3Zw?oc=5",
-  "remarks/6760",
-  "remarks/6761",
-  "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&amp;at_campaign=rss",
-  "https://www.aljazeera.com/news/2027/1/1/cuba-relying-on-china-to-develop-drones-us-intel-assessment-claims-report?traffic_source=rss",
-  "https://www.aljazeera.com/news/2027/1/1/rescues-continue-as-72-die-in-two-avalanches-in-indian-administered-kashmir?traffic_source=rss",
   "https://news.google.com/rss/articles/CBMicEFVX3lxTE1tSU93RnlTUnQ5aGNHbnFid1BscEJLc1ZtSUxScWNCZ2t0UUhyaTdPT1Izc1d5ZVVWbTBpTC1EeExDc3U0MHEzdExPLUliNzRSRTM0VHBiMHAxRkVIcnFlQnluTnJGYTZ6aUpUOFpQc3o?oc=5",
   "https://news.google.com/rss/articles/CBMic0FVX3lxTE1oaUV0VXRNUEd1S0d4RkNmLUVhYk83UGhqNHpWeFgycWZySEdPczNjV0NKdzM4TTA5R0tSTUVzTldaUkFrMG9aaVo4cVhTMW0waG1QemI1OEVTdUxfSVB3Rk1oUGVxZWN1ckp2c19USG1tNUE?oc=5",
   "https://news.google.com/rss/articles/CBMid0FVX3lxTFBSZ1RXS1FLNVNESjkzdXZONDlXbXRIekJPdUJrZ3F4RklJREpaLVVYWEY3eU1FbUhSODJVZnplaWl0Mi0zTmNBVFNCaElJV05Kb1ZNYXU3cnpyMU5adzJfeDZ4RDIyYk1HVGdLbnlBU1U1TnBaLUpV?oc=5",
@@ -498,5 +492,11 @@
   "https://news.google.com/rss/articles/CBMifkFVX3lxTE1BbXBDMzhya2lxWW1NNHJtMDlZZ3JrMG13SW5rcW1EOTRUUkF1WnhVMFBmU29Bc0FGYmxVVmhtdkRibDBRVVJ5MDVzMnVxWVZvUzNJWnZ0cTg4Nmp1X2lFZl9tb3RHd2dxS1MycnhleDBwUDgyZ0dSZENNakktd9IBgwFBVV95cUxNcEdYeWo4amJZOHRGa3FxdkFJN3JMaWFJNjdTNXkza2tmREwwM2NzM0xocTFrRW9FSnRVWUF6cmREa3o5akRybjVHX0F4Qm5DMWJuRHpic3lGRDFYUldOcFFXb0ZwZGstZmgxLTJnNm12QlJVR3dwUDg4NlczRWlmWHcxWQ?oc=5",
   "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcm01Y01wY3JPdGE4TXRVNHV0cUhLQURBVXVLZTZyU2JFNFN3NmxTOVhYNW9rWUQ2d3ZPeURXaVNRaXRYZGJiNVdoTWNXaVRQTjRNVGJ2a2hCQTJMTlQzWTJVMmQtZXhsZVFzUk5GY05FVHVkYTFHV3B4MUpGMWhkRFk5bWlQckxCSlJTd2pZbHhBcXRucjctNHIwN3NmeGJCb3JCcGZuempMYm9xTFZZ?oc=5",
   "insiderpaper/46814",
-  "https://www.polygon.com/mewgenics-radical-rat-rain-bug-combat/"
+  "https://www.polygon.com/mewgenics-radical-rat-rain-bug-combat/",
+  "insiderpaper/46820",
+  "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far?traffic_source=rss",
+  "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-rock-baghdads-green-zone-after-strikes-on-pmf-headquarters?traffic_source=rss",
+  "https://news.google.com/rss/articles/CBMinAFBVV95cUxOS3ZXS3VHVVpzNFF5TXpiMVJkU3Uxemh6dlZVRmJZTjlJM3ptYzh6MmVmNktfMElsWVRuU25mSC15eXB3SmJOeUVCM3BrZDQtYmNKS28tZTFYaXVIZVRFN05JMmxrUUlyZ2tTaXBWdk5pVS1va2FfT2hNMFZ3dDFqR25WYkhQNlJsY0pCUTNaRFVBTVJtcS05eXAtR0U?oc=5",
+  "cointelegraph/74227",
+  "https://www.videogameschronicle.com/features/will-third-time-be-the-charm-for-tomb-raider-legacy-of-atlantis/"
 ]
